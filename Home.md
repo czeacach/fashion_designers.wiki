@@ -18,6 +18,6 @@ A travers une démarche exploratoire, on s'efforcera de proposer un modèle du c
 
 ## Phase exploratoire
 
--  Listes de créateurs et créatrices de mode
+-   [ Liste de créateurs.trices de mode ](https://github.com/czeacach/fashion_designers/wiki/Liste-de-cr%C3%A9ateurs.trices-de-mode)
     
 -   Catalogue des informations
