@@ -2,7 +2,7 @@
 
 Ce catalogue contient une liste de classes d'objets, ainsi que de leurs propriétés et relations.
 
-Pour les individus ou instances voir les exemples que contient  [que contient **ce fichier**](https://github.com/Sciences-historiques-numeriques/astronomers/blob/main/documents/astronomers_liste_informations.xlsx).
+Pour les individus ou instances voir les exemples que contient  [que contient **ce fichier**](https://github.com/czeacach/fashion_designers/blob/main/fashiondesigners_liste_informations.xlsx).
 
 
 
