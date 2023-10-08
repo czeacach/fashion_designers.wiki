@@ -19,6 +19,7 @@ Voir définition dans le *Trésor de la langue française:* https://www.cnrtl.fr
 -   ***Intension de la classe*** = propriétés qu'ils/elles partagent:   (cf. ici, ils possèdent tous un nom, un âge, un genre, une formation, un lieu de naissance, etc.)
 
 Voir explications et définitions dans *Dicophilo:*
+
 https://dicophilo.fr/definition/extension/
 https://dicophilo.fr/definition/intension/
 
@@ -45,14 +46,14 @@ https://dicophilo.fr/definition/intension/
    
 ### Personne
  - nom
- -  date de naissance
- -  lieu de naissance
- -  lieux de formation
- -  lieux de travail
+ - date de naissance
+ - lieu de naissance
+ - lieux de formation
+ - lieux de travail
  - genre
  - origine
- -  origines sociales ( classe populaire, classe moyenne, classe moyenne supérieure, élite)
- -  origines familiales (immigration ou non )
+ - origines sociales ( classe populaire, classe moyenne, classe moyenne supérieure, élite)
+ - origines familiales (immigration ou non )
  - formation créations autres occupations (réalisateur.trice, photographe, journaliste, etc.)
 
 ### Institution
@@ -62,13 +63,11 @@ https://dicophilo.fr/definition/intension/
  - Type (maison de mode, magasine de mode, grand magasin, lieu de formation)
 
 ### Lieu
-
 -   nom
 -   type ( ville, campagne, capitale)
 -   coordonnées géographiques
 
 ### Créations de mode vestimentaire
-
  - Type (mode féminine, mode masculine, chapeau, chaussures) 
  - Techniques (drapé, coupe en biais, utilisation du jersey, de la soie, etc.)
  - Caractéristiques (sexy, conceptuel, streetwear, bcbg, minimalisme, architectural, baroque, romantiques, monochromie, etc.)
@@ -78,15 +77,15 @@ https://dicophilo.fr/definition/intension/
 
  - personne est née dans lieu
  - personne a travaillé dans lieu
- -  personne s’est formée dans lieu
+ - personne s’est formée dans lieu
  - personne a travaillé dans institution
- -  personne s’est formée dans institution
+ - personne s’est formée dans institution
  - personne a été remarquée par institution
  - personne est élève/apprentie de personne
  - personne est collègue de personne
- -  personne est fondatrice d’institution
- -  Créations de mode ont pour créatrice personne
- - Créations de mode ont pour lieu de création lieu
- - Créations de mode ont pour lieu de création institution
- - Créations de mode ont pour lieu de vente institution
- - Créations de mode ont pour lieu de diffusion institution
+ - personne est fondatrice d’institution
+ - créations de mode ont pour créatrice personne
+ - créations de mode ont pour lieu de création lieu
+ - créations de mode ont pour lieu de création institution
+ - créations de mode ont pour lieu de vente institution
+ - créations de mode ont pour lieu de diffusion institution
