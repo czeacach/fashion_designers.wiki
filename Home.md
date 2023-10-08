@@ -20,4 +20,4 @@ A travers une démarche exploratoire, on s'efforcera de proposer un modèle du c
 
 -   [ Liste de créateurs.trices de mode ](https://github.com/czeacach/fashion_designers/wiki/Liste-de-cr%C3%A9ateurs.trices-de-mode)
     
--   Catalogue des informations
+-   [ Catalogue des informations] (https://github.com/czeacach/fashion_designers/wiki/Catalogue-des-informations)
