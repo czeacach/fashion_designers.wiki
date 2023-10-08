@@ -1,0 +1,6 @@
+-   Créateur.trice de mode : Wikipedia
+    -   https://fr.wikipedia.org/wiki/Styliste
+    - https://en.wikipedia.org/wiki/Fashion_design
+-   Listes de créateurs.trices de mode:
+    -   https://fr.wikipedia.org/wiki/Liste_de_stylistes
+    -   https://en.wikipedia.org/wiki/Fashion_design
