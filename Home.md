@@ -4,7 +4,7 @@ Ce projet a pour but d’étudier l’évolution de la représentation du vêtem
 
 Autrement dit, il s'agir d'étudier l'évolution du champ de la mode, sous l'angle de la production, non pas en étudiant les maisons de couture, qui ont fait l'objet de recherches en sociologie, notamment par Pierre Bourdieu, dans [« *Le couturier et sa griffe. Contribution à une théorie de la magie* »](https://www.erudit.org/fr/revues/socsoc/2011-v43-n1-socsoc1522461/1003529ar/), mais plus spécifiquement les individus producteurs -les créateurs.trices de mode.
 
-En effet, la mode vestimentaire est par nature, définie par un changement continu de styles et de pratiques. Il s'agira donc de voir dans quelle mesure ce changement est lié à la classe des créateurs.trices de mode.
+En effet, la mode vestimentaire est par nature, définie par un changement continu de styles et de pratiques. Il s'agira donc de voir dans quelle mesure ce changement est lié au positionnement des créateurs.trices de mode dans le champ.
 
  - Ont-ils.elles eu un rôle notable à jouer dans ces changements?
  
