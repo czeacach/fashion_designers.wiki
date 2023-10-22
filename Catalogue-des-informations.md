@@ -52,11 +52,8 @@ https://dicophilo.fr/definition/intension/
  - lieux de travail
  - genre
  - origine
- - origines sociales ( classe populaire, classe moyenne, classe moyenne supérieure, élite)
- - origines familiales (immigration ou non )
  - formation
  - créations
- - autres occupations (réalisateur.trice, photographe, journaliste, etc.)
 
 ### Institution
  - Nom
