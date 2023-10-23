@@ -34,8 +34,7 @@ https://dicophilo.fr/definition/intension/
  - Si les propriétés de la classe évoluent au fil du temps, ces évolutions coïncident-elles avec des changements majeurs dans la représentation du vêtement ? (cf. la minijupe pour les femmes dans les années 1960)
 
  - Quels types de formation ont-ils/elles suivi en fonction de
-   leur époque, de leur origine géographique, de leur genre et de leur
-   origine sociale ?
+   leur époque, de leur origine géographique, de leur genre?
 
  - Des pôles de productions se sont-ils dessinés à certaines périodes ? Si oui, où et quand ? 
 
