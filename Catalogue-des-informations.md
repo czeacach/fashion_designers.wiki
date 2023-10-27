@@ -32,6 +32,9 @@ Voir définition dans le *Trésor de la langue française:* https://www.cnrtl.fr
 
    
 ### Personne
+
+Définition: Cette classe est celle des créateurs/ créa­trices de mode. C'est à dire, comme le définit Frédéric Godart dans son ouvrage _[Sociologie de la Mode]_(https://www.cairn.info/feuilleter.php?ID_ARTICLE=DEC_GODAR_2010_01_0067),: « tout indi­vidu  dont  le  métier  ou  la  profession  est  de  créer  des  designs de mode. (...) En  français, l’avantage  du  terme « créateur » ou « créatrice » de  mode  est qu’il est assez large et qu’il rend justice aux différentes facettes de  la  profession  de fashion  designer qui ne se limite pas à réaliser  des  croquis  ou à transformer  des  tendances  cultu­relles  en  vêtements,  même  si  ce  sont  des éléments  impor­tants du processus qui conduit à la réalisation des collections.»
+
  - nom
  - date de naissance
  - lieu de naissance
@@ -42,6 +45,7 @@ Voir définition dans le *Trésor de la langue française:* https://www.cnrtl.fr
 
 
 ### Institution
+Définition: cette classe se réfère à toute forme d'organisation interne reconnue dans le champ de la mode qui servent à la création, formation, diffusion et vente dans ce domaine.
  - Nom
  - Siège
  - Date de fondation
@@ -55,6 +59,8 @@ Voir définition dans le *Trésor de la langue française:* https://www.cnrtl.fr
 -   continent
 
 ### Créations de mode vestimentaire
+Définition: par création de mode vestimentaire, on entend un ensemble de vêtements créés pour une institution par un/une créateur/trice de mode caractérisé par un style et des techniques caractéristiques dans la période de collaboration entre le/la créateur/trice et l'institution. Par exemple, Karl Lagerfeld a travaillé pour Chanel (1983-2019), Fendi (1964-2019), Chloé (1963-1983), Balmain (1955-1962). Pour chacune de ces institutions, il développa un style différent en adéquation avec l'héritage de cette dernière, c'est pourquoi, nous avons décidé de définir les créations comme une collaboration de courte ou longue durée entre un créateur de mode et une institution.
+
  - Type (mode féminine, mode masculine, mode féminine et masculine) 
  - Techniques (drapé, coupe en biais, utilisation du jersey, de la soie, etc.)
  - Style (sexy, conceptuel, streetwear, bcbg, minimalisme, architectural, baroque, romantique, monochromie, etc.)
@@ -66,15 +72,20 @@ Voir définition dans le *Trésor de la langue française:* https://www.cnrtl.fr
 
 ## Relations entre objets
 
+Relations temporelles
  - personne est née dans lieu
  - personne a travaillé dans lieu
  - personne s’est formée dans lieu
  - personne a travaillé dans institution
  - personne s’est formée dans institution
  - personne a été remarquée par institution
+
+Relations sociales
+
  - personne est élève/apprentie de personne
  - personne est collègue de personne
  - personne a fondé institution
+
  - créations de mode ont pour créatrice personne
  - créations de mode ont pour lieu de création lieu
  - créations de mode sont créées pour institution
