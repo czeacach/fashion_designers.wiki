@@ -13,64 +13,57 @@ Pour les individus ou instances voir les exemples que contient  [que contient **
 
 Voir définition dans le *Trésor de la langue française:* https://www.cnrtl.fr/definition/classe
 
-**Définitions:**
-
--   ***Extension de la classe*** = ensemble des individus ( cf. ici, une des classe étudiées est celle des créateurs et créatrices de mode dans le monde, du XIXe siècle au XXIe siècle)
--   ***Intension de la classe*** = propriétés qu'ils/elles partagent:   (cf. ici, ils possèdent tous un nom, un âge, un genre, une formation, un lieu de naissance, etc.)
-
-Voir explications et définitions dans *Dicophilo:*
-
-https://dicophilo.fr/definition/extension/
-https://dicophilo.fr/definition/intension/
 
 **Questions:**
 
  - Observe-t-on une homogénéité des propriétés au sein de la classe?
  
- -  Les propriétés de la classe évoluent-elles au fil du temps et en fonction de l'espace? (par exemple, y a-t-il plus de femmes créatrices de mode à un certain moment ou à certains endroits du monde ?)
+ -  Les propriétés de la classe évoluent-elles au fil du temps et en fonction de l'espace? (par exemple, y a-t-il plus de femmes créatrices de mode à un certain moment et/ ou à certains endroits du monde ?)
  
- - Y a-t-il des éléments structurants au sein de la classe? ( par exemple l'apparition de sous-groupes dans un certain espace-temps? cf. [les Six d'Anvers](https://fr.wikipedia.org/wiki/Six_d%27Anvers))
+ - Y a-t-il des éléments structurants au sein de la classe? (par exemple l'apparition de sous-groupes dans un certain espace-temps? cf. [les Six d'Anvers](https://fr.wikipedia.org/wiki/Six_d%27Anvers))
    
- - Si les propriétés de la classe évoluent au fil du temps, ces évolutions coïncident-elles avec des changements majeurs dans la représentation du vêtement ? (cf. la minijupe pour les femmes dans les années 1960)
+ - Si les propriétés de la classe évoluent au fil du temps, ces évolutions coïncident-elles avec des changements majeurs dans la création de mode vestimentaire? (cf. la minijupe pour les femmes dans les années 1960)
 
- - Quels types de formation ont-ils/elles suivi en fonction de
-   leur époque, de leur origine géographique, de leur genre?
+ - Quels types de formation ont-ils/elles suivi en fonction de leur époque, de leur origine géographique, de leur genre?
 
- - Des pôles de productions se sont-ils dessinés à certaines périodes ? Si oui, où et quand ? 
-
- - Les relations entre ces créateurs et  créatrices de mode a-t-elle  joué un rôle dans les changements majeurs relatifs à la représentation du vêtement ? Si oui, quels types (formation, travail en commun, repérage d'un créateur par un autre) et dans quelle mesure?
+ - Des pôles de création se sont-ils dessinés à certaines périodes ? Si oui, où et quand ? Comment ont-ils évolués dans le temps?
  
- - Les relations entre créateurs.trices et institutions ont-ils contribué à lancer des changements majeurs relatifs à la représentation du vêtement? ( cf. le rôle des magasines de mode et des grands magasins comme plateforme de diffusion de cette nouvelle représentation, peut-être plus tard le rôle des école de design et des collections de fin d'années. Cf. Alexander McQueen, John Galliano)
+ - Les relations entre créateurs.trices et institutions ont-ils contribué à lancer des changements majeurs dans la mode vestimentaire? (cf. le rôle des magasines de mode et des grands magasins comme plateforme de diffusion, peut-être plus tard le rôle des école de design et des collections de fin d'années. Cf. Alexander McQueen, John Galliano)
 
    
 ### Personne
  - nom
  - date de naissance
  - lieu de naissance
- - lieux de formation
- - lieux de travail
  - genre
  - origine
- - formation
- - créations
+ - formation 1
+ - formation 2
+
 
 ### Institution
  - Nom
  - Siège
  - Date de fondation
- - Type (maison de mode, magasine de mode, grand magasin, lieu de formation)
+ - Date de fermeture
+ - Type (maison de mode, magazine de mode, grand magasin, institution de formation)
 
 ### Lieu
 -   nom
--   type ( ville, campagne, capitale)
 -   coordonnées géographiques
+-   pays
+-   continent
 
 ### Créations de mode vestimentaire
- - Type (mode féminine, mode masculine, chapeau, chaussures) 
+ - Type (mode féminine, mode masculine, mode féminine et masculine) 
  - Techniques (drapé, coupe en biais, utilisation du jersey, de la soie, etc.)
- - Caractéristiques (sexy, conceptuel, streetwear, bcbg, minimalisme, architectural, baroque, romantiques, monochromie, etc.)
+ - Style (sexy, conceptuel, streetwear, bcbg, minimalisme, architectural, baroque, romantique, monochromie, etc.)
+- Lieu de conceptualisation
+- Institution 
+- Personne
+- Années de création
 
-  
+
 ## Relations entre objets
 
  - personne est née dans lieu
@@ -81,9 +74,9 @@ https://dicophilo.fr/definition/intension/
  - personne a été remarquée par institution
  - personne est élève/apprentie de personne
  - personne est collègue de personne
- - personne est fondatrice d’institution
+ - personne a fondé institution
  - créations de mode ont pour créatrice personne
  - créations de mode ont pour lieu de création lieu
- - créations de mode ont pour lieu de création institution
- - créations de mode ont pour lieu de vente institution
- - créations de mode ont pour lieu de diffusion institution
+ - créations de mode sont créées pour institution
+ - créations de mode sont vendues par institution
+ - créations de mode sont diffusées par institution
