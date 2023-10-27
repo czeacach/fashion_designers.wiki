@@ -9,9 +9,7 @@ Pour les individus ou instances voir les exemples que contient  [que contient **
 ## Objets (avec propriétés)
 
 **Le concept**
-***Classe :*** "Ensemble d'êtres ou d'objets réunis en raison des traits qui leur sont communs."
-
-Voir définition dans le *Trésor de la langue française:* https://www.cnrtl.fr/definition/classe
+***Classe :*** "Ensemble d'êtres ou d'objets réunis en raison des traits qui leur sont communs.", selon la définition du [*Trésor de la langue française*](https://www.cnrtl.fr/definition/classe) 
 
 
 **Questions:**
@@ -33,7 +31,7 @@ Voir définition dans le *Trésor de la langue française:* https://www.cnrtl.fr
    
 ### Personne
 
-Définition: Cette classe est celle des créateurs/ créa­trices de mode. C'est à dire, comme le définit Frédéric Godart dans son ouvrage _[Sociologie de la Mode]_(https://www.cairn.info/feuilleter.php?ID_ARTICLE=DEC_GODAR_2010_01_0067),: « tout indi­vidu  dont  le  métier  ou  la  profession  est  de  créer  des  designs de mode. (...) En  français, l’avantage  du  terme « créateur » ou « créatrice » de  mode  est qu’il est assez large et qu’il rend justice aux différentes facettes de  la  profession  de fashion  designer qui ne se limite pas à réaliser  des  croquis  ou à transformer  des  tendances  cultu­relles  en  vêtements,  même  si  ce  sont  des éléments  impor­tants du processus qui conduit à la réalisation des collections.»
+Définition: Cette classe est celle des créateurs/ créa­trices de mode. C'est à dire, comme le définit Frédéric Godart dans son ouvrage [_Sociologie de la Mode ](https://www.cairn.info/feuilleter.php?ID_ARTICLE=DEC_GODAR_2010_01_0067),: « tout indi­vidu  dont  le  métier  ou  la  profession  est  de  créer  des  designs de mode. (...) En  français, l’avantage  du  terme « créateur » ou « créatrice » de  mode  est qu’il est assez large et qu’il rend justice aux différentes facettes de  la  profession  de fashion  designer qui ne se limite pas à réaliser  des  croquis  ou à transformer  des  tendances  cultu­relles  en  vêtements,  même  si  ce  sont  des éléments  impor­tants du processus qui conduit à la réalisation des collections.»
 
  - nom
  - date de naissance
