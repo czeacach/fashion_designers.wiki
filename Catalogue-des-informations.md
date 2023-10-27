@@ -70,22 +70,22 @@ Pour les individus ou instances voir les exemples que contient  [que contient **
 
 ## Relations entre objets
 
-Relations temporelles
+Evènements singuliers (une occurrence à un moment m)
  - personne est née dans lieu
+ - personne a été remarquée par institution (par exemple  Michael Kors est remarqué par Vera Wang qui travaille comme journaliste pour Vogue, puis  par Dawn Mello du grand magasin Bergdorf Goodman)
+ - personne a fondé institution (par exemple, Christian Dior a créé sa maison de couture en 1946)
+ - créations de mode sont diffusées par institution (par exemple la collection Été 1999 d'Olivier Theysken figure dans la liste des "25 défilés de mode les plus inoubliables des années 1990" du magazine Vogue US)
+
+Relations qui se déroulent dans le temps (d'un moment m à un autre moment m) 
  - personne a travaillé dans lieu
- - personne s’est formée dans lieu
+ - personne s’est formée dans lieu 
  - personne a travaillé dans institution
  - personne s’est formée dans institution
- - personne a été remarquée par institution
-
-Relations sociales
-
- - personne est élève/apprentie de personne
- - personne est collègue de personne
- - personne a fondé institution
-
  - créations de mode ont pour créatrice personne
  - créations de mode ont pour lieu de création lieu
  - créations de mode sont créées pour institution
- - créations de mode sont vendues par institution
- - créations de mode sont diffusées par institution
+
+Relations sociales
+ - personne est élève/apprentie de personne
+ - personne est collègue de personne
+ 
