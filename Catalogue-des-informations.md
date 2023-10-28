@@ -35,12 +35,12 @@ Pour les individus ou instances voir les exemples que contient  [que contient **
 
  - nom
  - date de naissance
- - lieu de naissance
  - genre
  - origine
  - formation 1
  - formation 2
  - formation 3
+
 
 ### Institution
 **Définition:** Cette classe se réfère à toute forme d'organisation interne reconnue dans le champ de la mode qui servent à la création, formation, diffusion et vente dans ce domaine.
@@ -71,7 +71,6 @@ Pour les individus ou instances voir les exemples que contient  [que contient **
 ## Relations entre objets
 
 Evènements singuliers (une occurrence à un moment m)
- - personne est née dans lieu 
  - personne a été remarquée par institution (par exemple  Michael Kors est remarqué par Vera Wang qui travaille comme journaliste pour Vogue, puis  par Dawn Mello du grand magasin Bergdorf Goodman)
  - personne a fondé institution (par exemple, Christian Dior a créé sa maison de couture en 1946)
  - créations de mode sont diffusées par institution (par exemple la collection Été 1999 d'Olivier Theysken figure dans la liste des "25 défilés de mode les plus inoubliables des années 1990" du magazine Vogue US)
@@ -86,6 +85,5 @@ Relations qui se déroulent dans le temps (d'un moment m à un autre moment m)
 
 
 Relations sociales
- - personne est élève/apprentie de personne 
  - personne est collègue de personne (Par exemple, Phoebe Philo travaille comme assistante de Stella McCartney)
  
