@@ -72,7 +72,6 @@ Pour les individus ou instances voir les exemples que contient  [que contient **
 
 Evènements singuliers (une occurrence à un moment m)
  - Institution remarque personne (par exemple  Michael Kors est remarqué par Vera Wang qui travaille comme journaliste pour Vogue, puis  par Dawn Mello du grand magasin Bergdorf Goodman)
- - personne a fondé institution (par exemple, Christian Dior a créé sa maison de couture en 1946)
  - créations de mode sont diffusées par institution (par exemple la collection Été 1999 d'Olivier Theysken figure dans la liste des "25 défilés de mode les plus inoubliables des années 1990" du magazine Vogue US)
 
 Relations qui se déroulent dans le temps (d'un moment m à un autre moment m) 
