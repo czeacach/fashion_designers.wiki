@@ -75,7 +75,6 @@ Evènements singuliers (une occurrence à un moment m)
  - créations de mode sont diffusées par institution (par exemple la collection Été 1999 d'Olivier Theysken figure dans la liste des "25 défilés de mode les plus inoubliables des années 1990" du magazine Vogue US)
 
 Relations qui se déroulent dans le temps (d'un moment m à un autre moment m) 
- - personne a travaillé dans lieu (par exemple Kenzo Takada a travaillé à Paris de 1970 à 1993)
  - personne s’est formée dans lieu (Par exemple, Nicolas Ghesquière fait ses premiers pas dans la mode au cours d'un stage chez Agnès b., à Paris)
  - personne a travaillé dans institution (Par exemple, Martin Margiela travaille comme premier assistant chez Jean Paul Gaultier de 1984 à 1888).
  - personne s’est formée dans institution (Par exemple, Martin Margiela s'est formé à l'Académie royale des beaux-arts d'Anvers de 1974 à 1980).
