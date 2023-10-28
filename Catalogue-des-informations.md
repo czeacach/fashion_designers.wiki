@@ -40,7 +40,7 @@ Pour les individus ou instances voir les exemples que contient  [que contient **
  - origine
  - formation 1
  - formation 2
-
+ - formation 3
 
 ### Institution
 **Définition:** Cette classe se réfère à toute forme d'organisation interne reconnue dans le champ de la mode qui servent à la création, formation, diffusion et vente dans ce domaine.
@@ -59,33 +59,33 @@ Pour les individus ou instances voir les exemples que contient  [que contient **
 ### Créations de mode vestimentaire
 **Définition:** Par création de mode vestimentaire, on entend un ensemble de vêtements créés pour une institution par un/une créateur.trice de mode caractérisé par un style et des techniques caractéristiques dans la période de collaboration entre le/la créateur.trice et l'institution. Par exemple, Karl Lagerfeld a travaillé pour Chanel (1983-2019), Fendi (1964-2019), Chloé (1963-1983), Balmain (1955-1962). Pour chacune de ces institutions, il a développé un style différent en adéquation avec l'héritage de cette dernière, c'est pourquoi, nous avons décidé de définir les créations comme une collaboration de courte ou longue durée entre un créateur de mode et une institution. 
 
- - Type (mode féminine, mode masculine, mode féminine et masculine) 
+
  - Techniques (drapé, coupe en biais, utilisation du jersey, de la soie, etc.)
- - Style (sexy, conceptuel, streetwear, bcbg, minimalisme, architectural, baroque, romantique, monochromie, etc.)
+ - Style (sportswear, conceptuel, streetwear, bcbg, minimalisme, architectural, baroque, romantique, monochromie, etc.)
 - Lieu de conceptualisation
 - Institution 
 - Personne
-- Années de création
-
+- Année de début
+- Année de fin 
 
 ## Relations entre objets
 
 Evènements singuliers (une occurrence à un moment m)
- - personne est née dans lieu
+ - personne est née dans lieu 
  - personne a été remarquée par institution (par exemple  Michael Kors est remarqué par Vera Wang qui travaille comme journaliste pour Vogue, puis  par Dawn Mello du grand magasin Bergdorf Goodman)
  - personne a fondé institution (par exemple, Christian Dior a créé sa maison de couture en 1946)
  - créations de mode sont diffusées par institution (par exemple la collection Été 1999 d'Olivier Theysken figure dans la liste des "25 défilés de mode les plus inoubliables des années 1990" du magazine Vogue US)
 
 Relations qui se déroulent dans le temps (d'un moment m à un autre moment m) 
- - personne a travaillé dans lieu
- - personne s’est formée dans lieu 
- - personne a travaillé dans institution
- - personne s’est formée dans institution
- - créations de mode ont pour créatrice personne
- - créations de mode ont pour lieu de création lieu
- - créations de mode sont créées pour institution
+ - personne a travaillé dans lieu (par exemple Kenzo Takada a travaillé à Paris de 1970 à 1993)
+ - personne s’est formée dans lieu (Par exemple, Nicolas Ghesquière fait ses premiers pas dans la mode au cours d'un stage chez Agnès b., à Paris)
+ - personne a travaillé dans institution (Par exemple, Martin Margiela travaille comme premier assistant chez Jean Paul Gaultier de 1984 à 1888).
+ - personne s’est formée dans institution (Par exemple, Martin Margiela s'est formé à l'Académie royale des beaux-arts d'Anvers de 1974 à 1980).
+ - créations de mode ont pour créatrice personne (Par exemple, les créations de la maison Chloé de 1997 à 2001 ont pour créatrices Stella McCartney).
+ - créations de mode ont pour lieu de création lieu (les créations de la maison Chloé créées entre 1997 à 2001 sont créées à Paris).
+
 
 Relations sociales
- - personne est élève/apprentie de personne
- - personne est collègue de personne
+ - personne est élève/apprentie de personne 
+ - personne est collègue de personne (Par exemple, Phoebe Philo travaille comme assistante de Stella McCartney)
  
