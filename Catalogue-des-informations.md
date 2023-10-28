@@ -60,8 +60,10 @@ Pour les individus ou instances voir les exemples que contient  [que contient **
 **Définition:** Par création de mode vestimentaire, on entend un ensemble de vêtements créés pour une institution par un/une créateur.trice de mode caractérisé par un style et des techniques caractéristiques dans la période de collaboration entre le/la créateur.trice et l'institution. Par exemple, Karl Lagerfeld a travaillé pour Chanel (1983-2019), Fendi (1964-2019), Chloé (1963-1983), Balmain (1955-1962). Pour chacune de ces institutions, il a développé un style différent en adéquation avec l'héritage de cette dernière, c'est pourquoi, nous avons décidé de définir les créations comme une collaboration de courte ou longue durée entre un créateur de mode et une institution. 
 
 
- - Techniques (drapé, coupe en biais, utilisation du jersey, de la soie, etc.)
- - Style (sportswear, conceptuel, streetwear, bcbg, minimalisme, architectural, baroque, romantique, monochromie, etc.)
+ - Technique 1 (drapé, coupe en biais, utilisation du jersey, de la soie, upcycling, etc.)
+- Technique 2 (drapé, coupe en biais, utilisation du jersey, de la soie, etc.)
+ - Style 1(sportswear, conceptuel, streetwear, bcbg, minimalisme, architectural, baroque, romantique, monochromie, etc.)
+- Style 2 (sportswear, conceptuel, streetwear, bcbg, minimalisme, architectural, baroque, romantique, monochromie, etc.)
 - Lieu de conceptualisation
 - Institution 
 - Personne
