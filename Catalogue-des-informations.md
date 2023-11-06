@@ -35,29 +35,57 @@ Pour les individus ou instances voir les exemples que contient  [que contient **
 
  - nom
  - date de naissance
+ - date de décès
  - genre
+- métier du père
+- métier de la mère
 
+### Appellation
+**Définition:** Cette classe se réfère aux différents noms que peut porter une personne ou une institution (cf.Yves St-Laurent qui s'appelle St-Laurent Paris depuis la venue d'Hedi Slimane)
+- nom
+-langue
+
+### Formation
+**Définition:** Cette classe se réfère à tout type de formation ayant été reçu par un créateur ou une créatrice de mode, sous forme d'études ou de stage/apprentissage au sein d'une institution, avant son activité de créateur/trice de mode.
+- année de début
+- année de fin
+
+### Domaine de formation
+**Définition:** Cette classe se réfère aux domaines de formation qu'un créateur ou une créatrice de mode a pu suivre avant son activité de créateur/trice de mode ( pas nécessairement dans le domaine de la mode, cf. Paco Rabanne étudie l'architecture).
+- nom
+- définition
 
 ### Institution
 **Définition:** Cette classe se réfère à toute forme d'organisation interne reconnue dans le champ de la mode qui servent à la création, formation, diffusion et vente dans ce domaine.
  - Nom
- - Siège
  - Date de fondation
  - Type (maison de mode, magazine de mode, grand magasin, institution de formation)
 
 ### Lieu
 -   nom
--   coordonnées géographiques
+-   longitude
+- latitude
 -   pays
 -   continent
 
-### Créations de mode vestimentaire
-**Définition:** Par création de mode vestimentaire, on entend un ensemble de vêtements créés pour une institution par un/une créateur.trice de mode caractérisé par un style et des techniques caractéristiques dans la période de collaboration entre le/la créateur.trice et l'institution. Par exemple, Karl Lagerfeld a travaillé pour Chanel (1983-2019), Fendi (1964-2019), Chloé (1963-1983), Balmain (1955-1962). Pour chacune de ces institutions, il a développé un style différent en adéquation avec l'héritage de cette dernière, c'est pourquoi, nous avons décidé de définir les créations comme une collaboration de courte ou longue durée entre un créateur de mode et une institution, caractérisées par un l'emploi de techniques spécifiques et par des styles spécifiques. 
+### Créations
+**Définition:** Par création, on entend un ensemble de vêtements créés pour une institution par un/une créateur.trice de mode caractérisé par un style et des techniques caractéristiques dans la période de collaboration entre le/la créateur.trice et l'institution. Par exemple, Karl Lagerfeld a travaillé pour Chanel (1983-2019), Fendi (1964-2019), Chloé (1963-1983), Balmain (1955-1962). Pour chacune de ces institutions, il a développé un style différent en adéquation avec l'héritage de cette dernière, c'est pourquoi, nous avons décidé de définir les créations comme une collaboration de courte ou longue durée entre un créateur de mode et une institution, caractérisées par un l'emploi de techniques spécifiques et par des styles spécifiques. 
 
+-   nom (cf. Créations de Karl Lagerfeld pour Chanel)
+-   année de début
+-   année de fin
 
-- Technique (drapé, coupe en biais, utilisation du jersey, de la soie, upcycling, etc.)
-- Style (sportswear, conceptuel, streetwear, bcbg, minimalisme, architectural, baroque, romantique, monochromie, etc.)
+### Technique
+- nom de la technique (drapé, coupe en biais, utilisation du jersey, de la soie, upcycling, etc.)
+- définition
 
+### Style
+- nom du style (sportswear, conceptuel, streetwear, bcbg, minimalisme, architectural, baroque, romantique, monochromie, etc).
+- définition
+
+### Type
+- nom du type (Prêt-à-porter masculin, Prêt-à-porter féminin, Haute-couture).
+- définition
 
 ## Relations entre objets
 
