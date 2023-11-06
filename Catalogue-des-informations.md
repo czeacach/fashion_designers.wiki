@@ -20,13 +20,13 @@ Pour les individus ou instances voir les exemples que contient  [que contient **
  
  - Y a-t-il des éléments structurants au sein de la classe? (par exemple l'apparition de sous-groupes dans un certain espace-temps? cf. [les Six d'Anvers](https://fr.wikipedia.org/wiki/Six_d%27Anvers))
    
- - Si les propriétés de la classe évoluent au fil du temps, ces évolutions coïncident-elles avec des changements majeurs dans la création de mode vestimentaire? (cf. la minijupe pour les femmes dans les années 1960)
+ - Si les propriétés de la classe évoluent au fil du temps, ces évolutions coïncident-elles avec des changements de style et de techniques dans la création de mode vestimentaire?
 
  - Quels types de formation ont-ils/elles suivi en fonction de leur époque, de leur origine géographique, de leur genre?
 
  - Des pôles de création se sont-ils dessinés à certaines périodes ? Si oui, où et quand ? Comment ont-ils évolués dans le temps?
  
- - Les relations entre créateurs.trices et institutions ont-ils contribué à lancer des changements majeurs dans la mode vestimentaire? (cf. le rôle des magasines de mode et des grands magasins comme plateforme de diffusion, peut-être plus tard le rôle des école de design et des collections de fin d'années. Cf. Alexander McQueen, John Galliano)
+ - Dans quelles mesures les relations entre créateurs.trices et institutions ont-ils contribué à lancer les changements dans la mode vestimentaire? (cf. le rôle des magasines de mode et des grands magasins comme plateforme de diffusion, peut-être plus tard le rôle des école de design et des collections de fin d'années. Cf. Alexander McQueen, John Galliano)
 
    
 ### Personne
@@ -36,10 +36,6 @@ Pour les individus ou instances voir les exemples que contient  [que contient **
  - nom
  - date de naissance
  - genre
- - origine
- - formation 1
- - formation 2
- - formation 3
 
 
 ### Institution
@@ -47,7 +43,6 @@ Pour les individus ou instances voir les exemples que contient  [que contient **
  - Nom
  - Siège
  - Date de fondation
- - Date de fermeture
  - Type (maison de mode, magazine de mode, grand magasin, institution de formation)
 
 ### Lieu
@@ -60,15 +55,10 @@ Pour les individus ou instances voir les exemples que contient  [que contient **
 **Définition:** Par création de mode vestimentaire, on entend un ensemble de vêtements créés pour une institution par un/une créateur.trice de mode caractérisé par un style et des techniques caractéristiques dans la période de collaboration entre le/la créateur.trice et l'institution. Par exemple, Karl Lagerfeld a travaillé pour Chanel (1983-2019), Fendi (1964-2019), Chloé (1963-1983), Balmain (1955-1962). Pour chacune de ces institutions, il a développé un style différent en adéquation avec l'héritage de cette dernière, c'est pourquoi, nous avons décidé de définir les créations comme une collaboration de courte ou longue durée entre un créateur de mode et une institution. 
 
 
- - Technique 1 (drapé, coupe en biais, utilisation du jersey, de la soie, upcycling, etc.)
+- Technique 1 (drapé, coupe en biais, utilisation du jersey, de la soie, upcycling, etc.)
 - Technique 2 (drapé, coupe en biais, utilisation du jersey, de la soie, etc.)
- - Style 1(sportswear, conceptuel, streetwear, bcbg, minimalisme, architectural, baroque, romantique, monochromie, etc.)
+- Style 1(sportswear, conceptuel, streetwear, bcbg, minimalisme, architectural, baroque, romantique, monochromie, etc.)
 - Style 2 (sportswear, conceptuel, streetwear, bcbg, minimalisme, architectural, baroque, romantique, monochromie, etc.)
-- Lieu de conceptualisation
-- Institution 
-- Personne
-- Année de début
-- Année de fin 
 
 ## Relations entre objets
 
