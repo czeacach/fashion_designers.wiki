@@ -26,7 +26,7 @@ type(_pk_technique_, nom, definition, notes)
 
 **n à n**
 
-institution_de_formation(_pk_institution_formation_, _fk_formation_, _fk_institution_, notes)
+institution_formation(_pk_institution_formation_, _fk_formation_, _fk_institution_, notes)
 
 decouverte_personne(_pk_decouverte_personne_, _fk_personne,_ _fk_institution_, notes)
 
