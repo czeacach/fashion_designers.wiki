@@ -10,7 +10,8 @@ Page dédiée au créateur de mode Tom Ford: [https://dbpedia.org/page/Tom_Ford]
     [http://dbpedia.org/property/birthPlace](http://dbpedia.org/property/birthPlace)
 
 - dbp:birthDate
-	- URI complète de la propriété:  [http://dbpedia.org/property/birthDate](http://dbpedia.org/property/birthDate)
+	- URI complète de la propriété:  
+[http://dbpedia.org/property/birthDate](http://dbpedia.org/property/birthDate)
 
 -   dbp:almaMater
     -   URI complète de la propriété:  
