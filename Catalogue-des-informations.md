@@ -14,7 +14,7 @@ Pour les individus ou instances voir les exemples que contient  [que contient **
 
 **Questions:**
 
- - Observe-t-on une homogénéité des propriétés au sein de la classe?
+- Observe-t-on une homogénéité des propriétés au sein de la classe? (par exemple, en ce qui concerne les parents des créateurs.trices de mode, leurs activités étaient-elles en lien avec ce domaine?)
  
  -  Les propriétés de la classe évoluent-elles au fil du temps et en fonction de l'espace? (par exemple, y a-t-il plus de femmes créatrices de mode à un certain moment et/ ou à certains endroits du monde ?)
  
@@ -90,17 +90,16 @@ Pour les individus ou instances voir les exemples que contient  [que contient **
 ## Relations entre objets
 
 Evènements singuliers (une occurrence à un moment m)
- - Institution remarque personne (par exemple  Michael Kors est remarqué par Vera Wang qui travaille comme journaliste pour Vogue, puis  par Dawn Mello du grand magasin Bergdorf Goodman)
+
  - créations de mode sont diffusées par institution (par exemple la collection Été 1999 d'Olivier Theysken figure dans la liste des "25 défilés de mode les plus inoubliables des années 1990" du magazine Vogue US)
 
 Relations qui se déroulent dans le temps (d'un moment m à un autre moment m) 
  - personne s’est formée dans lieu (Par exemple, Nicolas Ghesquière fait ses premiers pas dans la mode au cours d'un stage chez Agnès b., à Paris)
  - personne a travaillé dans institution (Par exemple, Martin Margiela travaille comme premier assistant chez Jean Paul Gaultier de 1984 à 1888).
  - personne s’est formée dans institution (Par exemple, Martin Margiela s'est formé à l'Académie royale des beaux-arts d'Anvers de 1974 à 1980).
- - créations de mode ont pour créatrice personne (Par exemple, les créations de la maison Chloé de 1997 à 2001 ont pour créatrices Stella McCartney).
- - créations de mode ont pour lieu de création lieu (les créations de la maison Chloé créées entre 1997 à 2001 sont créées à Paris).
-
+ - Personne a pour activité dans une institution (Par exemple, Stella McCartney a pour activité créatrice de mode chez Chloé de 1997 à 2001).
 
 Relations sociales
- - personne est collègue de personne (Par exemple, Phoebe Philo travaille comme assistante de Stella McCartney)
+- personne est parent de personne
+- personne est collègue de personne (Par exemple, Phoebe Philo travaille comme assistante de Stella McCartney)
  
