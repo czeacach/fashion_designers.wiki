@@ -1,14 +1,3 @@
-Ce projet vise à étudier les relations entre les changements intervenus dans le domaine de la mode vestimentaire depuis le 19e siècle jusqu’à nos jours, et la position des créateurs et créatrices de mode dans le champ de la mode vestimentaire, en analysant la structure et les dynamiques de ce dernier. 
-
-Autrement dit, il s'agir d'étudier l'évolution du champ de la mode, sous l'angle de création, non pas en étudiant les maisons de couture, qui ont fait l'objet de recherches en sociologie, notamment par Pierre Bourdieu, dans [« *Le couturier et sa griffe. Contribution à une théorie de la magie* »](https://www.erudit.org/fr/revues/socsoc/2011-v43-n1-socsoc1522461/1003529ar/), mais plus spécifiquement les individus producteurs-les créateurs.trices de mode.
-
-Il s'agira donc de voir dans quelle mesure ce changement est lié à l'évolution de la classe des créateurs.trices de mode dans le champ ainsi qu'à leur changement de position.
-
- 
- - Les changement dans les créations de mode vestimentaires coïncident-ils à un renouveau de la classe (par exemple à un certain moment, l'apparition de créateurs.trices de mode d'origines géographiques des normes précédentes, de formations différentes, ou l'augmentation du nombre de femmes créatrices de mode?)
- 
- -Ces changements sont-ils liés à un changement de domination dans le champ de la mode (par exemple l'arrivée d'un ou une créatrice de mode au sein d'une maison prestigieuse ?)
-
 ## Problématique
 
 A travers une démarche exploratoire, on s'efforcera, d'une part de proposer un modèle du champ de la mode vestimentaire dans le monde et de son évolution dans le temps (du 19e au 21e siècle). Autrement dit, on tentera de proposer une représentation simplifiée:
@@ -19,12 +8,37 @@ A travers une démarche exploratoire, on s'efforcera, d'une part de proposer un 
 
 D'autre part, nous adopterons une démarche prosopographique, c'est à dire [" une étude collective qui cherche à dégager les caractères communs d’un groupe d’acteurs historiques en se fondant sur l’observation systématique de leurs vies et de leurs parcours." ](https://www.cairn.info/revue-hypotheses-2015-1-page-263.htm). Pour dégager ces caractéristiques biographiques et professionnelles communes, nous collecterons les éléments caractéristiques des profils des différents agents du champ. 
 
-## Questions de recherche
+## Questions de recherche:
 
--   Origines géographiques et familiales des créateurs/créatrices de mode
--   Formation
--   Autres occupations successives
--   Activités en dehors de l'activité professionnelle
--   Créations
--   Relations avec des institutions (Magazines de mode, grands Magasins, Entreprise de mode)
--   Correspondances et réseaux
+### Questions d'observation "synchroniques", servant à mettre en évidence d'éventuelles structures au sein du champ:
+
+-   Quelles sont les origines géographiques des créateurs/créatrices de mode?
+-   Quelle formation ont suivi les créateurs/créatrices de mode? Dans quel domaine?
+-   Quelles autres activités professionnelles ont-ils/elles poursuivi en dehors de la création de mode vestimentaire?
+-   Quelles relations lient les créateurs/créatrices de mode entre eux/elles
+-   Quelles relations lient les créateurs/créatrices de mode avec des institutions (Magazines de mode, grands Magasins, entreprise de mode, Ecole de mode, etc.)
+
+
+### Questions d'observation "diachroniques", servant à mettre en évidence d'éventuelles évolution de ces structures dans le temps (du 19e au 21e siècle):
+
+ -  Les propriétés des créateurs/créatrices de mode évoluent-elles au fil du temps? (par exemple, y a-t-il plus de femmes créatrices de mode à un certain moment? Y a-t-il eu une évolution notable de l'origine géographique des créateurs/créatrices de mode? Peut-on observer une intensification/diminution des relations entre les créateurs/créatrices de mode et les institutions?)
+
+- Quels changements (de style, de techniques, de type) peut-on observer dans la création de mode vestimentaire? ( Par exemple, y a-t-il eu une augmentation des créations de mode masculine au cours du temps?) 
+
+-  Ces changements sont-ils corrélés avec l'évolutions des propriétés des créateurs/créatrices de mode?
+
+- Les types de formation suivies par les créateurs/créatrices de mode ont-elles évolué dans le temps?
+
+- Des pôles de création se sont-ils dessinés à certaines périodes ? Si oui, où et quand ? Comment ont-ils évolués dans le temps?
+
+- Des pôles de formation se sont-ils dessinés à certaines périodes ? Si oui, où et quand ? Comment ont-ils évolués dans le temps?
+ 
+ 
+
+
+
+
+
+
+
+ 
