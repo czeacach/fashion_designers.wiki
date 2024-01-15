@@ -1,43 +1,30 @@
 
+### n à 1
+personne(pk_personne, nom, genre, date_deces, fk_naissance, notes)
+appellation(pk_appellation, appellation, langue, type_apellation, fk_personne, notes)
+institution(pk_institution, nom_institution, type_institution, fk_lieu, fk_domaine, notes)
+artefact(pk_creation, date_debut, date_fin, fk_personne, notes)
+formation(pk_formation, nom_formation, date_debut, date_fin, fk_domaine, fk_personne, notes)
+activite(pk_activite, date_debut, date_fin, fk_institution, fk_domaine, fk_metier, notes)
+naissance(pk_naissance, date, fk_parent,  fklieu notes)
 
-**1 à n**
+### pas de relation
+domaine(pk_domaine, nom, definition, notes)
+lieu(pk_lieu, nom, longitude, latitude, pays, continent, notes)
+technique(pk_technique, nom_technique, definition, notes)
+style(pk_style, nom_style, definition, notes)
+type(pk_technique, nom_type, definition, notes)
+relation(pk_relation, personne_cible, personne_source, notes)
+metier(pk_metier, nom_metier, definition, notes)
 
-personne(_pk_personne_, nom, genre, date_naissance, date_deces, metier_pere, metier_mere, _fk_lieu,_ notes)
-
-appellation(_pk_appellation_, nom, langue, _fk_personne_, notes)
-
-institution(_pk_institution_, nom, date_fondation, type_institution, _fk_lieu_, notes)
-
-creation(_pk_creation,_ _date_debut, date_fin, fk_personne,_ notes)
-
-formation(_pk_formation_, nom, date_debut, date_fin, _fk_domaine_, notes)
-
-**pas de relation**
-
-domaine(_pk_domaine_, nom, definition, notes)
-
-lieu(_pk_lieu_, nom, longitude, latitude, pays, continent, notes)
-
-technique(_pk_technique_, nom, definition, notes)
-
-style(_pk_style_, nom, definition, notes)
-
-type(_pk_technique_, nom, definition, notes)
-
-**n à n**
-
-institution_formation(_pk_institution_formation_, _fk_formation_, _fk_institution_, notes)
-
-decouverte_personne(_pk_decouverte_personne_, _fk_personne,_ _fk_institution_, notes)
-
-diffusion_creation(_pk_diffusion_creation_, _fk_creation,_ _fk_institution_, notes)
-
-commanditaire_creation(_pk_commanditaire_creation,_ _fk_creation,_ _fk_institution_, notes)
-
-technique_creation(_pk_technique_creation,_ _fk_creation,_ _fk_technique_, notes)
-
-type_creation(_pk_type_creation,_ _fk_creation,_ _fk_type_, notes)
-
-style_creation(_pk_style_creation,_ _fk_creation,_ _fk_style_, notes)
-
-collaboration_personne(_pk_collaboration_personne_, _fk_personne1,_ _fk_personne1_, notes)
+### n à n
+diffusion_artefact (pk_diffusion_artefact, fk_artefact, fk_institution, notes)
+commanditaire_artefact(pk_commanditaire_artefact, fk_artefact, fk_artefact, notes)
+technique_artefact(pk_technique_artefact, fk_artefact, fk_artefact, notes)
+type_artefact(pk_type_artefact, fk_artefact, fk_type, notes)
+style_artefact(pk_style_artefact, pk_artefact, fk_style, notes)
+soustype_pere(pk_soustype_pere, fk_pere, fk_parent, notes)
+soustype_mere(pk_soustype_mere,  fk_mere, fk_parent, notes)
+type_parent (pk_type_parent, fk_relation, fk_parent, notes)
+type_collegue (pk_type_collegue, fk_relation, fk_collegue, notes)
+relation_personne ( pk_relation_personne, fk_relation, fkpersonne, notes)
