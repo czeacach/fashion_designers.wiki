@@ -5,11 +5,11 @@ Ce projet vise à étudier les relations entre les changements intervenus dans l
 
 ## Système d'information
 
-### [](https://github.com/Sciences-historiques-numeriques/astronomers/wiki#phase-exploratoire)Phase exploratoire
+### [](https://github.com/czeacach/fashion_designers/wiki/Probl%C3%A9matique-et-questionnement)Phase exploratoire
 
 -   [Problématique et questionnement](https://github.com/Sciences-historiques-numeriques/astronomers/wiki/Problematique-Questionnement)
--   [Listes de créateurs/créatrices de mode](https://github.com/Sciences-historiques-numeriques/astronomers/wiki/Listes-d%27astronomes)
--   [Catalogue des informations](https://github.com/Sciences-historiques-numeriques/astronomers/wiki/Catalogue-des-informations)
+-   [Listes de créateurs/créatrices de mode](https://github.com/czeacach/fashion_designers/wiki/Liste-de-cr%C3%A9ateurs.trices-de-mode)
+-   [Catalogue des informations](https://github.com/czeacach/fashion_designers/wiki/Catalogue-des-informations)
 
 ### [](https://github.com/Sciences-historiques-numeriques/astronomers/wiki#cr%C3%A9ation-de-la-base-de-donn%C3%A9es)Création de la base de données
 
@@ -18,5 +18,5 @@ Ce projet vise à étudier les relations entre les changements intervenus dans l
 
 ### [](https://github.com/Sciences-historiques-numeriques/astronomers/wiki#r%C3%A9cup%C3%A9ration-et-analyse-de-donn%C3%A9es-existantes)Récupération et analyse de données existantes
 
--   [Explorer DBpedia](https://github.com/Sciences-historiques-numeriques/astronomers/wiki/Explorer-DBpedia)
+-   [Explorer DBpedia](https://github.com/czeacach/fashion_designers/wiki/Explorer-Dbpedia)
     
