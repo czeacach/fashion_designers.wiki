@@ -13,8 +13,8 @@ Ce projet vise à étudier les relations entre les changements intervenus dans l
 
 ### [](https://github.com/Sciences-historiques-numeriques/astronomers/wiki#cr%C3%A9ation-de-la-base-de-donn%C3%A9es)Création de la base de données
 
--   [Commentaire du modèle conceptuel](https://github.com/Sciences-historiques-numeriques/astronomers/wiki/Mod%C3%A8le-conceptuel-%28MCD%29%3A-commentaire)
--   [Modèle logique ou relationnel](https://github.com/Sciences-historiques-numeriques/astronomers/wiki/Mod%C3%A8le-logique-ou-relationnel)
+-   [Commentaire du modèle conceptuel](https://github.com/czeacach/fashion_designers/wiki/Mod%C3%A8le-conceptuel-(MCD):-commentaire)
+-   [Modèle logique ou relationnel](https://github.com/czeacach/fashion_designers/wiki/Mod%C3%A8le-logique-ou-relationnel)
 
 ### [](https://github.com/Sciences-historiques-numeriques/astronomers/wiki#r%C3%A9cup%C3%A9ration-et-analyse-de-donn%C3%A9es-existantes)Récupération et analyse de données existantes
 
