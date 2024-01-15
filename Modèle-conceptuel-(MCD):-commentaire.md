@@ -1,5 +1,5 @@
 
-Ce document contient le commentaire du modèle conceptuel, ainsi que des exemples. Il permet ainsi à tout chercheur de comprendre et employer ce modèle conceptuel pour un autre projet de recherche.
+Ce document contient le commentaire du modèle conceptuel, ainsi que des exemples. Il permet ainsi à tout chercheur de comprendre et employer ce modèle conceptuel pour un autre projet de recherche selon le concept d'["interopérabilité des données"](https://phn-wiki.ish-lyon.cnrs.fr/doku.php?id=intro_histoire_numerique:principes_fair). En effet, l'un de ses trois piliers est le partage d'un même vocabulaire.
 
    
 ### Personne
