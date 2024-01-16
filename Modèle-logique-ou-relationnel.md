@@ -34,6 +34,7 @@ type_collegue (pk_type_collegue, fk_relation, fk_collegue, notes)
 
 relation_personne ( pk_relation_personne, fk_relation, fkpersonne, notes)
 
+### Sans clé étrangère
 
 domaine(pk_domaine, nom, definition, notes)
 
