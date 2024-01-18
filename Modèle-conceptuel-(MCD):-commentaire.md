@@ -20,14 +20,13 @@ Ce document contient le commentaire du modèle conceptuel, ainsi que des exemple
 **Définition:** Cette classe se réfère à toute forme d'organisation interne reconnue dans le champ de la mode qui servent à la création, formation, diffusion et vente dans ce domaine. On y trouve par exemple des maisons de couture, des magazines de mode et des Grands magasins.
 
 ### Lieu
+**Définition:** Situation spatiale de quelque chose, de quelqu'un permettant de le localiser, de déterminer une direction, une trajectoire. 
 
-### Créations
-**Définition:** Par création, on entend un ensemble de vêtements créés pour une institution par un/une créateur.trice de mode caractérisé par un style et des techniques caractéristiques dans la période de collaboration entre le/la créateur.trice et l'institution. Par exemple, Karl Lagerfeld a travaillé pour Chanel (1983-2019), Fendi (1964-2019), Chloé (1963-1983), Balmain (1955-1962). Pour chacune de ces institutions, il a développé un style différent en adéquation avec l'héritage de cette dernière, c'est pourquoi, nous avons décidé de définir les créations comme une collaboration de courte ou longue durée entre un créateur de mode et une institution, caractérisées par un l'emploi de techniques spécifiques et par des styles spécifiques. 
-
+### Artefact
+**Définition:** Par artefact on entend un ensemble de vêtements créés pour une institution par un/une ou plusieurs créateurs.trices de mode,  caractérisé par un ou plusieurs propriétés (type, style et techniques) durant son activité professionnelle de directeur artistique pour cette institution. Par exemple, Karl Lagerfeld a travaillé pour Chanel (1983-2019), Fendi (1964-2019), Chloé (1963-1983), Balmain (1955-1962). Pour chacune de ces institutions, il a développé un style différent en adéquation avec l'héritage et les codes de cette dernière.
 
 ### Technique
 
 ### Style
-
 
 ### Type
