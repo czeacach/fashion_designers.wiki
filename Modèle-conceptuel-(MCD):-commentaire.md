@@ -51,3 +51,6 @@ Ce document contient le commentaire du modèle conceptuel, ainsi que des exemple
 
 ### Naissance
 **Définition:** Commencement de la vie pour une personne, engendrée par une relation de type "être conjoint de" entre deux personne, caractérisée par un lieu et une date spécifiques.
+
+### Lancement
+**Définition:** Diffusion d'un artefact au début de l'activité d'un créateur de mode pour une institution qui contribue à promouvoir son activité. Il peut être de type médiatique, via une diffusion dans des magazines de mode, ou commercial, via une diffusion dans des Grands Magasins.
