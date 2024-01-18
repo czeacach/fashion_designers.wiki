@@ -14,7 +14,7 @@
     WHERE nom_metier= 'createur de mode '
     ORDER BY nom_personne ASC
 
-## Vue correspondante de cette même requête SQL
+### Vue correspondante de cette même requête SQL
 
     CREATE VIEW v_personne_exercant_activite_createur_de_mode_2 as
     SELECT DISTINCT nom_personne as nom_createur_de_mode
