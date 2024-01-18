@@ -1,7 +1,7 @@
 # Le champ de la mode vestimentaire dans le monde, du 19e au 21e siècle
 
 Ce projet vise à étudier les relations entre les changements intervenus dans le domaine de la mode vestimentaire depuis le 19e siècle jusqu’à nos jours, et la position des créateurs et créatrices de mode dans le champ de la mode vestimentaire, en analysant la structure et les dynamiques de ce dernier. Autrement dit, il s'agir d'étudier l'évolution du champ de la mode, sous l'angle de création, en s'intéressant spécifiquement aux créateurs et créatrices de mode ainsi qu'aux créations qu'ils/elles ont produites. Il s'agira de voir dans quelle mesure l'évolution des créations de mode est-elles corrélée à l'évolution des propriétés des créateurs.trices de mode dans le champ.
-
+![Article du New York Times](https://static01.nyt.com/images/2023/10/10/fashion/KERING-WOMEN/KERING-WOMEN-jumbo.jpg?quality=75&auto=webp)
 
 ## Système d'information
 
