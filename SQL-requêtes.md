@@ -78,6 +78,9 @@
             WHERE nom_metier= 'createur de mode ')
             ORDER BY nom_personne ASC
 
+![](https://drive.google.com/file/d/1qRQrCLowpjA2FhKqjJbZow0zm1tz59UT/view?usp=sharing)
+
+On peut ensuite exporter les données en format CSV comme ici analyser les données grâce à un tableau croisé dynamique
 
 ## Visualiser les rapports professionnels entre une personne et une institution
 Requête SQL permettant de visualiser les personne ayant exercé une activité chez Dior, leur rôle au sein de la maison et les dates extrême de leur activité
