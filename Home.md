@@ -14,11 +14,11 @@ La question du manque de diversité des profils des créateurs de mode des maiso
 -   [Listes de créateurs/créatrices de mode](https://github.com/czeacach/fashion_designers/wiki/Liste-de-cr%C3%A9ateurs.trices-de-mode)
 -   [Catalogue des informations](https://github.com/czeacach/fashion_designers/wiki/Catalogue-des-informations)
 
-### [](https://github.com/Sciences-historiques-numeriques/astronomers/wiki#cr%C3%A9ation-de-la-base-de-donn%C3%A9es)Création de la base de données
+### [](https://github.com/Sciences-historiques-numeriques/astronomers/wiki#cr%C3%A9ation-de-la-base-de-donn%C3%A9es)Création de la base de données et requêtes SQL
 
 -   [Commentaire du modèle conceptuel](https://github.com/czeacach/fashion_designers/wiki/Mod%C3%A8le-conceptuel-(MCD):-commentaire)
 -   [Modèle logique ou relationnel](https://github.com/czeacach/fashion_designers/wiki/Mod%C3%A8le-logique-ou-relationnel)
-- 
+- [Requêtes SQL](https://github.com/czeacach/fashion_designers/wiki/Mod%C3%A8le-logique-ou-relationnel)
 
 ### [](https://github.com/Sciences-historiques-numeriques/astronomers/wiki#r%C3%A9cup%C3%A9ration-et-analyse-de-donn%C3%A9es-existantes)Récupération et analyse de données existantes
 
