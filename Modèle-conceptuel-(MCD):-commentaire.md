@@ -33,3 +33,17 @@ Ce document contient le commentaire du modèle conceptuel, ainsi que des exemple
 
 ### Type
 **Définition:** Catégorie des artefacts en fonction des catégories employées dans le champ de la mode: prêt-à-porter masculin, prêt-à-porter féminin, haute couture. 
+
+### Métier
+**Définition [du Larousse](https://www.larousse.fr/dictionnaires/francais/m%C3%A9tier/50997):**Profession caractérisée par une spécificité exigeant un apprentissage, de l'expérience, etc.
+
+### Activité
+**Définition:** Le fait d'être actif dans un domaine spécifique durant une telle certaine période temporelle. Il s'agit d'une classe temporalité 
+
+### Relation
+
+### Type relation
+
+### Role relation
+
+### Naissance
