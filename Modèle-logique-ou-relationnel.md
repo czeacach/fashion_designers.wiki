@@ -1,5 +1,4 @@
 
-### 19 tables classes et 4 tables n-n = 22 tables
 
 ### n à 1
 personne(pk_personne, nom, definition, genre, date_deces, fk_naissance, fk_institution, notes)
