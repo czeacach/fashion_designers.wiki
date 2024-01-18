@@ -20,13 +20,16 @@ Ce document contient le commentaire du modèle conceptuel, ainsi que des exemple
 **Définition:** Cette classe se réfère à toute forme d'organisation interne reconnue dans le champ de la mode qui servent à la création, formation, diffusion et vente dans ce domaine. On y trouve par exemple des maisons de couture, des magazines de mode et des Grands magasins.
 
 ### Lieu
-**Définition:** Situation spatiale de quelque chose, de quelqu'un permettant de le localiser, de déterminer une direction, une trajectoire. 
+**Définition du [Larousse](https://www.larousse.fr/dictionnaires/francais/lieu/47076#:~:text=%2DC.-,lieu%20n.m.,Locaux%2C%20terrain.):** Situation spatiale de quelque chose, de quelqu'un permettant de le localiser, de déterminer une direction, une trajectoire. 
 
 ### Artefact
 **Définition:** Par artefact on entend un ensemble de vêtements créés pour une institution par un/une ou plusieurs créateurs.trices de mode,  caractérisé par un ou plusieurs propriétés (type, style et techniques) durant son activité professionnelle de directeur artistique pour cette institution. Par exemple, Karl Lagerfeld a travaillé pour Chanel (1983-2019), Fendi (1964-2019), Chloé (1963-1983), Balmain (1955-1962). Pour chacune de ces institutions, il a développé un style différent en adéquation avec l'héritage et les codes de cette dernière.
 
 ### Technique
+**Définition:** Savoir-faire pratique mobilisé dans le cadre de la création d'un artefact par un créateur de mode. Par exemple, la technique du drapé consiste à  draper un ensemble de plis souples sur un modèle pour créer un vêtement, par opposition au travail de coupe d'après un patron (tailoring). L'usage de matériaux appartient également à la technique. Par exemple, Paco Rabanne est connu pour avoir employé du métal et du plastique dans la conception de ses vêtements.
 
 ### Style
+**Définition:** Ensemble des caractéristiques esthétiques d'un artefact. Un artefact peut être qualifié d'"élégant" ou d'"extravagant". 
 
 ### Type
+**Définition:** Catégorie des artefacts en fonction des catégories employées dans le champ de la mode: prêt-à-porter masculin, prêt-à-porter féminin, haute couture. 
