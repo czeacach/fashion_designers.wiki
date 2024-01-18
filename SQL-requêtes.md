@@ -92,3 +92,19 @@ Requête SQL permettant de visualiser les personne ayant exercé une activité c
     ON (fk_institution_act =pk_institution)
     WHERE nom_institution='Dior'
 
+## Visualiser les types d'artefact réalisés par les institutions
+
+### Requête SQL sélectionnant les noms et les lieux des institutions ayant créé des collections de haute couture
+
+    SELECT DISTINCT nom_institution, nom_lieu
+    FROM artefact
+    JOIN type_artefact ta2 
+    ON (fk_artefact=pk_artefact)
+    JOIN "type" t 
+    ON (fk_type=pk_type)
+    JOIN institution i 
+    ON (fk_institution =pk_institution)
+    JOIN lieu l 
+    ON (fk_lieu=pk_lieu)
+    WHERE nom_type='haute couture'
+    ORDER BY nom_institution ASC
