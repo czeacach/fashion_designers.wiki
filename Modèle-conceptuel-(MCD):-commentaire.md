@@ -4,20 +4,20 @@ Ce document contient le commentaire du modèle conceptuel, ainsi que des exemple
    
 ### Personne
 
-**Définition:** Cette classe est celle des créateurs/ créa­trices de mode. C'est à dire, comme le définit Frédéric Godart dans son ouvrage [Sociologie de la Mode ](https://www.cairn.info/feuilleter.php?ID_ARTICLE=DEC_GODAR_2010_01_0067) (p. 68): « tout indi­vidu  dont  le  métier  ou  la  profession  est  de  créer  des  designs de mode. (...) En  français, l’avantage  du  terme « créateur » ou « créatrice » de  mode  est qu’il est assez large et qu’il rend justice aux différentes facettes de  la  profession  de fashion  designer qui ne se limite pas à réaliser  des  croquis  ou à transformer  des  tendances  cultu­relles  en  vêtements,  même  si  ce  sont  des éléments  impor­tants du processus qui conduit à la réalisation des collections.» Nous nous concentrerons uniquement sur les créateurs.trices de vêtement, laissant ainsi de côté les créateurs.trices d'accessoires (chapeaux, bijoux, maroquinerie, chaussure, etc.)
+**Définition:** Tout être humain.
 
 ### Appellation
-**Définition:** Cette classe se réfère aux différents noms que peut porter une personne ou une institution (cf.Yves St-Laurent qui s'appelle St-Laurent Paris depuis la venue d'Hedi Slimane)
+**Définition:** Cette classe se réfère aux différents noms que peut porter une personne, autres que son appellation d'Etat civile (par exemple un nom uniquement professionnel).
 
 ### Formation
-**Définition:** Cette classe se réfère à tout type de formation ayant été reçu par un créateur ou une créatrice de mode, sous forme d'études ou de stage/apprentissage au sein d'une institution, avant son activité de créateur/trice de mode.
+**Définition:** Cette classe se réfère à tout type de formation ayant été reçu par une personne qu'elle soit académique (études) ou pratiques (stage/apprentissage) au sein d'une institution, avant son activité professionnelle. 
 
-### Domaine de formation
-**Définition:** Cette classe se réfère aux domaines de formation qu'un créateur ou une créatrice de mode a pu suivre avant son activité de créateur/trice de mode ( pas nécessairement dans le domaine de la mode, cf. Paco Rabanne étudie l'architecture).
+### Domaine
+**Définition:** Cette classe se réfère à la thématique générale de l'activité, ou la formation d'une personne, ainsi que de l'activité d'une institution.
 
 
 ### Institution
-**Définition:** Cette classe se réfère à toute forme d'organisation interne reconnue dans le champ de la mode qui servent à la création, formation, diffusion et vente dans ce domaine.
+**Définition:** Cette classe se réfère à toute forme d'organisation interne reconnue dans le champ de la mode qui servent à la création, formation, diffusion et vente dans ce domaine. On y trouve par exemple des maisons de couture, des magazines de mode et des Grands magasins.
 
 ### Lieu
 
