@@ -1,4 +1,4 @@
-
+Ce modèle permet de transcrire le modèle conceptuel sous une forme relationnelle pour faciliter la création de la base de données
 
 ### n à 1
 personne(pk_personne, nom, definition, genre, date_deces, fk_naissance, fk_institution, notes)
