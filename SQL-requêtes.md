@@ -25,3 +25,69 @@
     ON (fk_personne=pk_personne)
     WHERE nom_metier= 'createur de mode '
     ORDER BY nom_personne ASC
+
+## Visualisation des lieux de naissance
+### Requête SQL servant à sélectionner les  lieux de naissance et les noms de toutes les personnes 
+
+    SELECT nom_lieu, nom_personne
+    FROM lieu
+    JOIN naissance n 
+    ON (fk_lieu=pk_lieu)
+    JOIN personne p
+    ON (fk_naissance=pk_naissance)
+    ORDER BY nom_personne ASC
+
+
+### Requête sélectionnant les lieux de naissance, les dates de naissance, les noms et les différentes appellations de de tous les créateurs de mode 
+        SELECT nom_personne, appellation, nom_lieu, date
+    FROM lieu
+    JOIN naissance n 
+    ON (fk_lieu=pk_lieu)
+    JOIN personne p
+    ON (fk_naissance=pk_naissance)
+    LEFT JOIN appellation a2 
+    ON (fk_personne_a=pk_personne)
+    WHERE nom_personne IN (SELECT DISTINCT nom_personne
+    FROM metier m 
+    JOIN activite a
+    ON (pk_metier=fk_metier)
+    JOIN personne p
+    ON (fk_personne=pk_personne)
+    WHERE nom_metier= 'createur de mode ')
+    ORDER BY nom_personne ASC
+
+## Visualiser les formations des créateurs de mode
+### Requête SQL servant à sélectionner les lieux de formations, les noms des institutions, le début des formations académiques réalisées par les créateurs de mode
+
+SELECT nom_personne, nom_domaine, nom_lieu ,nom_institution, date_debut
+    FROM domaine d 
+    JOIN formation f 
+    ON (fk_domaine_f=pk_domaine)
+    JOIN personne p 
+    ON (fk_personne=pk_personne)
+    JOIN institution i 
+    ON (pk_institution=fk_institution_f)
+    JOIN lieu l 
+    ON (pk_lieu=fk_lieu)
+    WHERE type_formation = 'formation académique' AND nom_personne IN (SELECT DISTINCT nom_personne
+    FROM metier m 
+    JOIN activite a
+    ON (pk_metier=fk_metier)
+    JOIN personne p
+    ON (fk_personne=pk_personne)
+    WHERE nom_metier= 'createur de mode ')
+    ORDER BY nom_personne ASC
+
+## Visualiser les rapports professionnels entre une personne et une institution
+Requête SQL permettant de visualiser les personne ayant exercé une activité chez Dior, leur rôle au sein de la maison et les dates extrême de leur activité
+
+    SELECT DISTINCT nom_personne, appellation, role_activite, date_debut , date_fin  
+    FROM personne p 
+    LEFT JOIN appellation a2 
+    ON (fk_personne_a=pk_personne)
+    JOIN activite a 
+    ON(fk_personne=pk_personne)
+    JOIN institution i 
+    ON (fk_institution_act =pk_institution)
+    WHERE nom_institution='Dior'
+
