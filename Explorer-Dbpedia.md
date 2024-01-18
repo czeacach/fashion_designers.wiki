@@ -1,4 +1,4 @@
-### Une fiche de créateur de monde dans DBPedia (données structurées)
+### Une fiche de créateur de mone dans DBPedia (données structurées)
 
 Page dédiée au créateur de mode Tom Ford: [https://dbpedia.org/page/Tom_Ford](https://dbpedia.org/page/Tom_Ford)
 
