@@ -80,7 +80,7 @@
 
 ![](https://drive.google.com/file/d/1qRQrCLowpjA2FhKqjJbZow0zm1tz59UT/view?usp=sharing)
 
-On peut ensuite exporter les données en format CSV comme ici analyser les données grâce à un tableau croisé dynamique
+On peut ensuite exporter les données en format CSV comme [ici](https://github.com/czeacach/fashion_designers/blob/c0d1d3d6812de7bf6ac7df00985abee3b290775d/Visualisation_donnees_formation_createurs.csv) analyser les données grâce à un tableau croisé dynamique
 
 ## Visualiser les rapports professionnels entre une personne et une institution
 Requête SQL permettant de visualiser les personne ayant exercé une activité chez Dior, leur rôle au sein de la maison et les dates extrême de leur activité
