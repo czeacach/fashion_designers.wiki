@@ -2,9 +2,11 @@
 
 Ce projet vise à étudier les relations entre les changements intervenus dans le domaine de la mode vestimentaire depuis le 19e siècle jusqu’à nos jours et la position des créateurs/créatrices de mode, en analysant la structure et les dynamiques de ce dernier. Autrement dit, il s'agir d'étudier l'évolution du champ de la mode, sous l'angle de la création, en s'intéressant spécifiquement aux créateurs et créatrices de mode ainsi qu'aux créations qu'ils/elles ont produites. Il s'agira de voir dans quelle mesure l'évolution des créations de mode est-elle corrélée à l'évolution des propriétés des créateurs/trices de mode dans le champ.
 
-La question du manque de diversité des profils des créateurs/trices de mode des maisons les plus prestigieuses a d'ailleurs récemment été soulevée par les médias, comme dans [cet article du New-York Times](https://www.nytimes.com/2023/10/11/style/designers-kering-diversity.html), dont l'image de couverture est représentée ci-dessous:
+La question du manque de diversité des profils des créateurs/trices de mode des maisons les plus prestigieuses a d'ailleurs récemment été soulevée par les médias, comme dans [cet article du _New-York Times_](https://www.nytimes.com/2023/10/11/style/designers-kering-diversity.html), dont l'image de couverture est représentée ci-dessous:
 
 ![Article du New York Times](https://static01.nyt.com/images/2023/10/10/fashion/KERING-WOMEN/KERING-WOMEN-jumbo.jpg?quality=75&auto=webp)
+
+Le titre de l'article **"Why is the industry going backward when it comes to diversity and designers?"** indiquerait qu'il y a eu par le passé plus de diversité dans leurs profils. Ce projet permet, entre autres, de vérifier cette affirmation.
 
 ## Système d'information
 
