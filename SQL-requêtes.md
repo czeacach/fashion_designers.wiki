@@ -115,3 +115,25 @@ Requête SQL permettant de visualiser les personne ayant exercé une activité c
     ON (fk_lieu=pk_lieu)
     WHERE nom_type='haute couture'
     ORDER BY nom_institution ASC
+
+### Requête SQL sélectionnant les noms et les lieux des institutions ayant créé des collections de prêt-à-porter masculin et féminin
+    SELECT DISTINCT nom_institution
+    FROM artefact
+    JOIN type_artefact ta2 
+    ON (fk_artefact=pk_artefact)
+    JOIN "type" t 
+    ON (fk_type=pk_type)
+    JOIN institution i 
+    ON (fk_institution =pk_institution)
+    WHERE nom_type='prêt-à-porter féminin'
+    INTERSECT  
+    SELECT DISTINCT nom_institution
+    FROM artefact
+    JOIN type_artefact ta2 
+    ON (fk_artefact=pk_artefact)
+    JOIN "type" t 
+    ON (fk_type=pk_type)
+    JOIN institution i 
+    ON (fk_institution =pk_institution)
+    WHERE nom_type='prêt-à porter masculin'
+    ORDER BY nom_institution ASC
