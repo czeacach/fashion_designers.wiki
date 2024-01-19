@@ -78,12 +78,12 @@
             WHERE nom_metier= 'createur de mode ')
             ORDER BY nom_personne ASC
 
-On peut ensuite exporter les données en format CSV comme [ici](https://github.com/czeacach/fashion_designers/blob/c0d1d3d6812de7bf6ac7df00985abee3b290775d/Visualisation_donnees_formation_createurs.csv) analyser les données grâce à un tableau croisé dynamique
+On peut ensuite exporter les données en format CSV comme [ici](https://github.com/czeacach/fashion_designers/blob/c0d1d3d6812de7bf6ac7df00985abee3b290775d/Visualisation_donnees_formation_createurs.csv) et analyser les données grâce à un tableau croisé dynamique.
 
-On peut par exemple observer les domaines d'études les plus fréquents des créateurs de mode:
+On peut par exemple observer les domaines d'études les plus fréquents des créateurs/trices de mode:
 ![les domaines d'études les plus fréquents des créateurs de mode.](https://github.com/czeacach/fashion_designers/blob/39ac5098d19b082bf95cfa1b1572901ac069cb14/graphique_domaine_etudes_createurs%20de%20mode.png)
 
-On peut également observer les institutions où ont étudié les créateurs de mode:
+On peut également observer les institutions où ont étudié les créateurs/trices de mode:
 ![](https://github.com/czeacach/fashion_designers/blob/39ac5098d19b082bf95cfa1b1572901ac069cb14/graphique_institution_formation_createurs.png)
 
 ## Visualiser les rapports professionnels entre une personne et une institution
