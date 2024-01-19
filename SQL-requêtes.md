@@ -99,6 +99,17 @@ Requête SQL permettant de visualiser les personne ayant exercé une activité c
     ON (fk_institution_act =pk_institution)
     WHERE nom_institution='Dior'
 
+### Requête SQL permettant de calculer le nombre de femmes ayant travaillé pour la Maison Doucet
+    SELECT COUNT (DISTINCT nom_personne)  
+    FROM personne p 
+    LEFT JOIN appellation a2 
+    ON (fk_personne_a=pk_personne)
+    JOIN activite a 
+    ON(fk_personne=pk_personne)
+    JOIN institution i 
+    ON (fk_institution_act =pk_institution)
+    WHERE (nom_institution='Maison Doucet')AND(genre="F")
+
 ## Visualiser les types d'artefact réalisés par les institutions
 
 ### Requête SQL sélectionnant les noms et les lieux des institutions ayant créé des collections de haute couture
