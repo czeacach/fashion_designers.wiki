@@ -12,7 +12,7 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 
 ### [](https://github.com/czeacach/fashion_designers/wiki/Probl%C3%A9matique-et-questionnement)Phase exploratoire
 
--   [Problématique et questionnement](https://github.com/Sciences-historiques-numeriques/astronomers/wiki/Problematique-Questionnement)
+-   [Problématique et questionnement](https://github.com/czeacach/fashion_designers/wiki/Probl%C3%A9matique-et-questionnement)
 -   [Listes de créateurs/créatrices de mode](https://github.com/czeacach/fashion_designers/wiki/Liste-de-cr%C3%A9ateurs.trices-de-mode)
 -   [Catalogue des informations](https://github.com/czeacach/fashion_designers/wiki/Catalogue-des-informations)
 
