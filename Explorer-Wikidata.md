@@ -187,3 +187,32 @@ SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }  
 ORDER BY DESC(?eff)
 ```
+## Inspection des appartenances à une organisation, avec dates si connues
+```
+SELECT DISTINCT ?item ?itemLabel ?birthYear ?statement ?organization ?organizationLabel 
+                ?startYear ?endYear  ?startTime ?endTime
+where {      
+    {?item wdt:P106 wd:Q3501317} # occupation is fashion designer.
+        UNION
+        {?item wdt:P101 wd:Q29583} # field of work is fashion design  
+        
+    ?item wdt:P31 wd:Q5; # Any instance of a human.
+            wdt:P569 ?birthDate;
+            # educated at
+            p:P463 ?statement.
+        ?statement ps:P463 ?organization.
+    OPTIONAL {
+                    ?statement pq:P580 ?startTime;
+                    pq:P582 ?endTime.
+        }
+    
+    BIND(REPLACE(str(?startTime), "(.*)([0-9]{4})(.*)", "$2") AS ?startYear)
+    BIND(REPLACE(str(?endTime), "(.*)([0-9]{4})(.*)", "$2") AS ?endYear)
+    
+    BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?birthYear)
+    FILTER(xsd:integer(?birthYear) > 1800 && xsd:integer(?birthYear) < 2001)
+        
+    SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
+    }
+ORDER BY ?birthYear ?startYear
+```
