@@ -247,6 +247,7 @@ where {
 ORDER BY ?birthYear ?startYear
 
 ```
+
 ## Liste de codes de propriétés potentiellement intéressantes:
 
 * [P69](https://www.wikidata.org/entity/P69) = educated at
