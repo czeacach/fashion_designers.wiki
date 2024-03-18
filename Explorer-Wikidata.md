@@ -24,3 +24,21 @@
 
 -   [occupation](https://m.wikidata.org/wiki/Property:P106)
 -   [field of work](https://m.wikidata.org/wiki/Property:P101)
+
+## Effectifs concernant 'occupation' et/ou 'field of work'
+
+```
+  SELECT (COUNT(*) as ?eff)
+    WHERE {
+        ?item wdt:P31 wd:Q5;  # Any instance of a human.
+       wdt:P106 wd:Q2034021 # with occupation dressmaker     
+    }
+# wdt:P106 wd:Q3501317  # with occupation fashion designer 4607  
+# wdt:P101 wd:Q29583 # field of work is fashion design 207
+# wdt:P106 wd:Q4845479 # with occupation grand couturier 84
+# wdt:P106 wd:Q29583  # with occupation fashion design 2
+# wdt:P101 wd:Q216053 # with field of work haute couture 6
+# wdt:P106 wd:Q2034021 # with occupation dressmaker 351
+
+} 
+```
