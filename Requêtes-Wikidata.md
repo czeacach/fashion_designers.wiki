@@ -25,7 +25,7 @@ ORDER BY DESC(?eff)
 
 ```
 
-## Requête pour trouver les personnes liées à l'occupation 
+## Requête pour trouver les personnes liées à l'occupation fashion designer ou au domaine de travail fashion design:
 
 ```
 SELECT DISTINCT ?item ?itemLabel ?year 
