@@ -3,20 +3,23 @@
 Il faudrait ensuite exporter les résultats en CSV et les importer dans une base de données créée à cet effet
 
 ```
-SELECT DISTINCT ?occupation ?occupationLabel ?occupationDescription 
+SELECT DISTINCT ?occupation ?eff ?occupationLabel ?occupationDescription
 WHERE {
 {
-SELECT ?item ?year ?occupation
-WHERE {
-    {?item wdt:P106 wd:Q3501317} # occupation is fashion designer.
+SELECT ?occupation (count(*) as ?eff)
+ WHERE {
+    {
+      {?item wdt:P106 wd:Q3501317} # occupation is fashion designer.
         UNION
-        {?item wdt:P101 wd:Q29583} # field of work is fashion design    
-?item wdt:P31 wd:Q5; # Any instance of a human.
-        wdt:P569 ?birthDate.
- ?item  wdt:P106 ?occupation.
-    BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
-    FILTER(xsd:integer(?year) > 1800 && xsd:integer(?year) < 2001)
-  }
+        {?item wdt:P101 wd:Q29583} # field of work is fashion design  
+     } 
+     ?item wdt:P31 wd:Q5; # Any instance of a human.
+          wdt:P569 ?birthDate.
+     ?item  wdt:P106 ?occupation.
+     BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
+     FILTER(xsd:integer(?year) > 1815 && xsd:integer(?year) < 2000)
+     }
+    GROUP BY ?occupation
 }
 
 SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
