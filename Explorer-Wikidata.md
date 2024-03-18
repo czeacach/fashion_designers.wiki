@@ -112,3 +112,78 @@ WHERE {
     }  
 ORDER BY ?year 
 ```
+# Liste des propriétés disponibles pour ces individus
+
+## Propriétés sortantes
+
+**Premières propriétés:**
+
+*  occupation | 8646
+*  date of birth | 4091
+*  instance of | 3967
+* sex or gender | 3910
+* given name | 3359
+* country of citizenship | 3309
+* place of birth | 2861
+* family name | 2407
+* educated at | 2134
+
+```
+SELECT ?p ?propLabel ?eff
+WHERE {
+{
+SELECT ?p  (count(*) as ?eff)
+WHERE {
+    {?item wdt:P106 wd:Q3501317} # occupation is fashion designer.
+        UNION
+        {?item wdt:P101 wd:Q29583} # field of work is fashion design    
+    ?item wdt:P31 wd:Q5; # Any instance of a human.
+            wdt:P569 ?birthDate.
+    ?item  ?p ?o.
+
+    BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
+    FILTER(xsd:integer(?year) > 1800 && xsd:integer(?year) < 2001)
+    }
+GROUP BY ?p 
+    }
+?prop wikibase:directClaim ?p .
+
+SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
+
+}  
+ORDER BY DESC(?eff)
+```
+## Propriétés entrantes
+
+**Premières propriétés**
+
+* performer | 2969 
+* cast member | 2188 |  
+* costume designer | 1445 |  
+* producer | 755
+
+```
+SELECT ?p ?propLabel ?eff ('   ' as ?notes)
+WHERE {
+{
+select ?p  (count(*) as ?eff)
+where {
+    {?item wdt:P106 wd:Q3501317} # occupation is fashion designer.
+        UNION
+        {?item wdt:P101 wd:Q29583} # field of work is fashion design    
+    ?item wdt:P31 wd:Q5; # Any instance of a human.
+            wdt:P569 ?birthDate.
+    ?s  ?p ?item.
+
+        BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
+        FILTER(xsd:integer(?year) > 1800 && xsd:integer(?year) < 2001)
+    }
+GROUP BY ?p 
+    }
+?prop wikibase:directClaim ?p .
+
+SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
+
+}  
+ORDER BY DESC(?eff)
+```
