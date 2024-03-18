@@ -1,5 +1,7 @@
 ## Requête pour trouver les occupations de l'effectif
 
+Il faudrait ensuite exporter les résultats en CSV et les importer dans une base de données créée à cet effet
+
 ```
 SELECT DISTINCT ?occupation ?occupationLabel 
 WHERE {
