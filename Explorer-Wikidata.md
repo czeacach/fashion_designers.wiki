@@ -3,7 +3,7 @@
 -   SPARQL Endpoint: https://query.wikidata.org/
 -   Query builder: https://query.wikidata.org/querybuilder/?uselang=en
 -   [SPARQL query service/queries](https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/queries)
--   [Structure of statements in Wikidata](https://www.wikidata.org/wiki/Help:Statements)]
+-   [Structure of statements in Wikidata](https://www.wikidata.org/wiki/Help:Statements)
 -   [Wikidata Property Explorer](https://prop-explorer.toolforge.org/)
 
 ## Inspection des notices
