@@ -45,13 +45,19 @@
 ```
 ## Effectif combinant "field of work" et "occupation"
 
-Effectif = 4814 au 18 mars 2024
+Effectif = 5568 au 18 mars 2024
 ```
 SELECT (COUNT(*) as ?eff)
     WHERE {
         ?item wdt:P31 wd:Q5;  # Any instance of a human.
         {?item wdt:P106 wd:Q3501317} # occupation is fashion designer.
         UNION
-        {?item wdt:P101 wd:Q29583} # field of work is fashion design            
-    }   
+        {?item wdt:P101 wd:Q29583} # field of work is fashion design  
+        UNION
+        {?item wdt:P106 wd:Q4845479} # with occupation grand couturier 
+        UNION
+        {?item wdt:P106 wd:Q2034021} # with occupation dressmaker 
+        UNION
+        {?item wdt:P106 wd:Q3610436} # with occupation personal stylist 
+    }     
 ```
