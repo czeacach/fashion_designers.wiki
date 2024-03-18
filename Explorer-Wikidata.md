@@ -72,3 +72,22 @@ SELECT (COUNT(*) as ?eff)
         {?item wdt:P101 wd:Q29583} # field of work is fashion design  
     }   
 ```
+## Les individus
+
+```
+SELECT DISTINCT ?item ?itemLabel ?dateBirth
+WHERE {
+    {
+       {?item wdt:P106 wd:Q3501317} # occupation is fashion designer.
+        UNION
+        {?item wdt:P101 wd:Q29583} # field of work is fashion design  
+        UNION
+        {?item wdt:P106 wd:Q4845479} # with occupation grand couturier 
+    }  
+    ?item wdt:P31 wd:Q5;  # Any instance of a human.
+          wdt:P569 ?dateBirth.
+  
+    SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
+    } 
+LIMIT 100
+```
