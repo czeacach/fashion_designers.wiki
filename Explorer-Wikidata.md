@@ -188,7 +188,7 @@ SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }  
 ORDER BY DESC(?eff)
 ```
-## Inspection des appartenances à une organisation, avec dates si connues
+## Inspection des appartenances à une organisation, avec dates si connues (membre d'une organisation)
 ```
 SELECT DISTINCT ?item ?itemLabel ?birthYear ?statement ?organization ?organizationLabel 
                 ?startYear ?endYear  ?startTime ?endTime
@@ -217,3 +217,40 @@ where {
     }
 ORDER BY ?birthYear ?startYear
 ```
+## Inspection des appartenances à une organisation, avec dates si connues (employé d'une organisation)
+```
+SELECT DISTINCT ?item ?itemLabel ?birthYear ?statement ?organization ?organizationLabel 
+                ?startYear ?endYear  ?startTime ?endTime
+where {      
+    {?item wdt:P106 wd:Q3501317} # occupation is fashion designer.
+        UNION
+        {?item wdt:P101 wd:Q29583} # field of work is fashion design  
+        
+    ?item wdt:P31 wd:Q5; # Any instance of a human.
+            wdt:P569 ?birthDate;
+            # educated at
+            p:P108 ?statement.
+        ?statement ps:P108 ?organization.
+    OPTIONAL {
+                    ?statement pq:P580 ?startTime;
+                    pq:P582 ?endTime.
+        }
+    
+    BIND(REPLACE(str(?startTime), "(.*)([0-9]{4})(.*)", "$2") AS ?startYear)
+    BIND(REPLACE(str(?endTime), "(.*)([0-9]{4})(.*)", "$2") AS ?endYear)
+    
+    BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?birthYear)
+    FILTER(xsd:integer(?birthYear) > 1800 && xsd:integer(?birthYear) < 2001)
+        
+    SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
+    }
+ORDER BY ?birthYear ?startYear
+
+```
+## Liste de codes de propriétés potentiellement intéressantes:
+
+* [P69](https://www.wikidata.org/entity/P69) = educated at
+* [P1066](https://www.wikidata.org/entity/P1066) = student of
+* [P4195](https://www.wikidata.org/entity/P4195) = category for employees of the organization
+* [P108](https://www.wikidata.org/entity/P108) = employer (person or organization for which the subject works or worked=
+* [P937](https://www.wikidata.org/entity/P937) = work location
