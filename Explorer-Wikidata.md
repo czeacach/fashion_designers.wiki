@@ -39,6 +39,7 @@
 # wdt:P106 wd:Q29583  # with occupation fashion design 2
 # wdt:P101 wd:Q216053 # with field of work haute couture 6
 # wdt:P106 wd:Q2034021 # with occupation dressmaker 351
+# wdt:P101 wd:Q28873655 # with field of work dressmaking 0
 
 } 
 ```
