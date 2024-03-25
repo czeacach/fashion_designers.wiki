@@ -1,7 +1,5 @@
 ## Requête pour trouver les occupations de l'effectif
 
-Il faudrait ensuite exporter les résultats en CSV et les importer dans une base de données créée à cet effet
-
 ```
 SELECT DISTINCT ?occupation ?eff ?occupationLabel ?occupationDescription
 WHERE {
@@ -76,6 +74,7 @@ SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 ORDER BY ASC(?year)
 
 ```
+**Les résultats ont été exportés en CSV et importés dans une base de données créée à cet effet.**
 
 ## Requête pour créer la table "occupation"(indiquant l'identifiant, le nom de l'occupation, la description de l'occupation):
 ```
@@ -98,4 +97,4 @@ SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }  
 ORDER BY DESC(?eff)
 ```
-
+**Les résultats ont été exportés en CSV et importés dans une base de données créée à cet effet.**
