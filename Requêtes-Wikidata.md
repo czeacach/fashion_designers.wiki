@@ -83,18 +83,20 @@ WHERE {
 {
 SELECT ?item ?year ?occupation
 WHERE {
-{?item  wdt:P106 wd:Q28692502} 
+    {?item wdt:P106 wd:Q3501317} # occupation is fashion designer.
+        UNION
+        {?item wdt:P101 wd:Q29583} # field of work is fashion design    
 ?item wdt:P31 wd:Q5; # Any instance of a human.
-    wdt:P569 ?birthDate.
+        wdt:P569 ?birthDate.
 ?item  wdt:P106 ?occupation.
-BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
-FILTER(xsd:integer(?year) > 1815 && xsd:integer(?year) < 2000)
+ BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
+ FILTER(xsd:integer(?year) > 1800 && xsd:integer(?year) < 2001)
 }
 
 }
 
 SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
 }  
-ORDER BY DESC(?eff)
+ORDER BY ASC(?occupation)
 ```
 **Les résultats ont été exportés en [CSV](https://github.com/czeacach/fashion_designers/blob/ca0990627f23d7c45bea0ae8a49fa33e81d5abe0/occupation.csv) et importés dans une [base de donées](https://github.com/czeacach/fashion_designers/blob/e3091dd1dc410248b4bbb462bd9a1a395032b268/Base%20de%20donn%C3%A9es/fashion_designers_data_analysis.db) créée à cet effet.**
