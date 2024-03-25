@@ -28,7 +28,7 @@ ORDER BY DESC(?eff)
 
 ```
 
-## Requête pour trouver les personnes liées à l'occupation fashion designer ou au domaine de travail fashion design:
+## Requête pour trouver les personnes liées à l'occupation fashion designer ou au domaine de travail fashion design au 19e et 20e siècle:
 
 ```
 SELECT DISTINCT ?item ?itemLabel ?year 
@@ -50,5 +50,29 @@ WHERE {
 SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
 }  
 ORDER BY DESC(?eff)
+
+```
+
+## Requête pour créer la table "personne"(indiquant l'identifiant, le nom, le genre et la date de naissance des créateurs/créatrices de modes):
+```
+SELECT DISTINCT ?item ?itemLabel ?year ?genreLabel 
+WHERE {
+{
+SELECT ?item ?year ?genre
+WHERE {
+    {?item wdt:P106 wd:Q3501317} # occupation is fashion designer.
+        UNION
+        {?item wdt:P101 wd:Q29583} # field of work is fashion design    
+?item wdt:P31 wd:Q5; # Any instance of a human.
+        wdt:P569 ?birthDate.
+ ?item wdt:P21 ?genre.
+    BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
+    FILTER(xsd:integer(?year) > 1800 && xsd:integer(?year) < 2001)
+  }
+}
+
+SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
+}  
+ORDER BY ASC(?year)
 
 ```
