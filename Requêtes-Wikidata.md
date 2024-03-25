@@ -99,4 +99,4 @@ SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }  
 ORDER BY ASC(?occupation)
 ```
-**Les résultats ont été exportés en [CSV](https://github.com/czeacach/fashion_designers/blob/ca0990627f23d7c45bea0ae8a49fa33e81d5abe0/occupation.csv) et importés dans une [base de donées](https://github.com/czeacach/fashion_designers/blob/e3091dd1dc410248b4bbb462bd9a1a395032b268/Base%20de%20donn%C3%A9es/fashion_designers_data_analysis.db) créée à cet effet.**
+**Les résultats ont été exportés en [CSV](https://github.com/czeacach/fashion_designers/blob/6bec8aaa76e190b9edb348ce877e881544458b7d/Fichiers_CSV/occupation.csv) et importés dans une [base de donées](https://github.com/czeacach/fashion_designers/blob/e3091dd1dc410248b4bbb462bd9a1a395032b268/Base%20de%20donn%C3%A9es/fashion_designers_data_analysis.db) créée à cet effet.**
