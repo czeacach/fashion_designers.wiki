@@ -97,4 +97,4 @@ SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }  
 ORDER BY DESC(?eff)
 ```
-**Les résultats ont été exportés en CSV et importés dans une base de données créée à cet effet.**
+**Les résultats ont été exportés en [CSV](https://github.com/czeacach/fashion_designers/blob/ca0990627f23d7c45bea0ae8a49fa33e81d5abe0/occupation.csv)et importés dans une base de données créée à cet effet.**
