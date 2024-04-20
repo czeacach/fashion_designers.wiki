@@ -1,6 +1,4 @@
-
-
-<table class="table table-striped table-sm table-borderless">
+<table>
   <tbody><tr>
     <th>p1</th>
     <th>eff</th>
