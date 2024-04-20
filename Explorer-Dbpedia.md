@@ -116,7 +116,40 @@ FILTER ( (?birthYear >= 1800 ))
 GROUP BY ?p1
 ORDER BY DESC(?eff)
 ```
-### Liste des propriétés entrentes
+### Liste des propriétés sortantes avec label en anglais
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?p1 (COUNT(*) as ?eff) ?label
+WHERE { 
+    {
+        {dbr:List_of_fashion_designers ?p ?o1.}
+        UNION
+        {dbr:List_of_List_of_grand_couturiers ?p ?o1.}
+        UNION
+        {?o1 ?p dbr:Couturier.}
+        UNION
+        {?o1 ?p dbr:FashionDesigner.}
+        UNION
+        {?o1 ?p dbr:Fashion_design.}
+        UNION
+        {?o1 ?p dbr:Haute_couture.}
+    }
+    ?o1 a dbo:Person;
+        dbp:birthDate | dbo:birthDate ?birthDate.
+    ?o2 ?p1 ?o1.
+    BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+    FILTER (?birthYear >= 1800)
+    ?p1 rdfs:label ?label_en . # Ajout de la récupération du libellé de p1 en anglais
+    FILTER (LANG(?label_en) = "en") # Filtrer les libellés en anglais
+    BIND(str(?label_en) AS ?label) # Convertir le libellé en une chaîne de caractères
+}
+GROUP BY ?p1 ?label
+ORDER BY DESC(?eff)
+```
+### Liste des propriétés entrantes
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
