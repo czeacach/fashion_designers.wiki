@@ -101,13 +101,13 @@ ORDER BY ASC(?occupation)
 ```
 **Les résultats ont été exportés en [CSV](https://github.com/czeacach/fashion_designers/blob/6bec8aaa76e190b9edb348ce877e881544458b7d/Fichiers_CSV/occupation.csv) et importés dans une [base de donées](https://github.com/czeacach/fashion_designers/blob/6bec8aaa76e190b9edb348ce877e881544458b7d/Base%20de%20donn%C3%A9es/fashion_designers_data_analysis.db) créée à cet effet.**
 
-## Requête pour trouver les nationalités (country of citzenship) de l'effectif
+## Requête pour trouver le pays de nationalité de l'effectif et créer la table wdt_personne_nationality
 
 ```
 SELECT DISTINCT ?item ?itemLabel ?year ?country ?countryLabel 
 WHERE {
 {
-SELECT ?item ?year ?country
+SELECT DISTINCT ?item ?country ?countryLabel 
 WHERE {
     {?item wdt:P106 wd:Q3501317} # occupation is fashion designer.
         UNION
@@ -117,11 +117,8 @@ WHERE {
  ?item wdt:P27 ?country
     BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
     FILTER(xsd:integer(?year) > 1800 && xsd:integer(?year) < 2001)
-  }
-}
-
-SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
-}  
-ORDER BY ASC(?year)
+SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
+        } 
+     ORDER BY ?year
 
 ```
