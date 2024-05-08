@@ -122,3 +122,25 @@ SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
      ORDER BY ?year
 
 ```
+## Requête pour créer la table "employer_person"(indiquant la personne, l'uri de la personne, l'employeur, l'uri de l'employeur):
+```
+SELECT DISTINCT ?item ?itemLabel ?employer ?employerLabel 
+WHERE {
+{
+SELECT ?item ?year ?employer
+WHERE {
+    {?item wdt:P106 wd:Q3501317} # occupation is fashion designer.
+        UNION
+        {?item wdt:P101 wd:Q29583} # field of work is fashion design    
+?item wdt:P31 wd:Q5; # Any instance of a human.
+        wdt:P569 ?birthDate.
+?item  wdt:P108 ?employer.
+ BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
+ FILTER(xsd:integer(?year) > 1800 && xsd:integer(?year) < 2001)
+}
+
+}
+SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
+}  
+ORDER BY ASC(?year)
+```
