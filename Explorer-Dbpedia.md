@@ -116,7 +116,7 @@ FILTER ( (?birthYear >= 1800 ))
 GROUP BY ?p1
 ORDER BY DESC(?eff)
 ```
-### Liste des propriétés sortantes avec label en anglais
+### Liste des propriétés sortantes
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
