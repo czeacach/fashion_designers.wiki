@@ -1,6 +1,6 @@
 ## Images analyse de réseaux
 
-[Relations-Personnes-organisations de l'ensemble de la population](https://drive.google.com/file/d/1Mfocn-5CX41YVJCIXHgYKI9YcfNrv6Nt/view?usp=drive_link)
+[Relations personnes-organisations de l'ensemble de la population](https://drive.google.com/file/d/1Mfocn-5CX41YVJCIXHgYKI9YcfNrv6Nt/view?usp=drive_link)
 
 [Relations personne-personne pour la période de 1801 à 1921](https://drive.google.com/file/d/1k-U4jRrcjTgcqiUVRYC0EhQwmaBAh9m6/view?usp=drive_link)
 
@@ -15,6 +15,6 @@
 
 [Carte choroplèthe - Evolution des lieux d'études](https://drive.google.com/file/d/1CKXvXgRWqACSvvNtHXrmw--UXxIUIZsc/view?usp=drive_link)
 
-[Carte de densité des effectifs des créateurs de mode par lieux d'études] (https://drive.google.com/file/d/1sjMP-D-YpioyWPZf3F5BCCqSCBD9j5Yx/view?usp=drive_link)
+[Carte de densité des effectifs des créateurs de mode par lieux d'études](https://drive.google.com/file/d/1sjMP-D-YpioyWPZf3F5BCCqSCBD9j5Yx/view?usp=drive_link)
 
 
