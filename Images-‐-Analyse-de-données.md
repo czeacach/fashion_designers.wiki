@@ -11,10 +11,8 @@
 
 ## Images spatialisation des lieux d'études
 
-[Carte à points - Evolution des lieux d'études](https://drive.google.com/file/d/1jYnB_W12ehVRkAhKjG5qEvPQZIj-JDpj/view?usp=drive_link)
+[Carte à points - Evolution des lieux d'études](https://drive.google.com/file/d/1V_kGXhY3IgGvbfXEPbGJpI5C-92adhD4/view?usp=drive_link)
 
-[Carte choroplèthe - Evolution des lieux d'études](https://drive.google.com/file/d/1CKXvXgRWqACSvvNtHXrmw--UXxIUIZsc/view?usp=drive_link)
-
-[Carte de densité des effectifs des créateurs de mode par lieux d'études](https://drive.google.com/file/d/1sjMP-D-YpioyWPZf3F5BCCqSCBD9j5Yx/view?usp=drive_link)
+[Carte choroplèthe - Evolution des lieux d'études](https://drive.google.com/file/d/1w6sHggy30WB7qO92uZUgFWjYNRg4pmzn/view?usp=drive_link)
 
 
