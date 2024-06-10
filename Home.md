@@ -30,6 +30,14 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 
 ### [](https://github.com/czeacach/fashion_designers/wiki#Analyse-de-donn%C3%A9es-de-Wikidata)Analyse des données de Wikidata (notebooks Python)
 
+**Questions de recherche**:
+
+**Comment les propriétés des créateurs/créatrices de mode évoluent-elles au fil du temps?(générations, genre, nationalité, relations, lieux de formation)** 
+* _Y a-t-il plus de créateurs.trices de mode à certaines périodes?_
+* _Y a-t-il plus de femmes/d'hommes créateurs.trices de mode à certaines périodes?_
+* _Y a-t-il eu une évolution notable de l'origine géographique des créateurs/créatrices de mode?_
+* _Peut-on observer une intensification/diminution des relations réciproques entre les créateurs/créatrices de mode?_
+* _Des pôles de formation se sont-ils dessinés à certaines périodes? Si oui, où et quand ? Comment ont-ils évolué dans le temps?_
 
  -   [Distribution des naissances dans le temps](https://github.com/czeacach/fashion_designers/blob/main/Colab_notebooks_examen/Distribution_naissances_fashiondesigners.ipynb)
 -   [Nationalités: analyse des données](https://github.com/czeacach/fashion_designers/blob/main/Colab_notebooks_examen/Analyse_nationalit%C3%A9s.ipynb)
