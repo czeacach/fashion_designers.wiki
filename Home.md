@@ -40,4 +40,6 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 -   [Analyse spatiale des lieux d'études](https://github.com/czeacach/fashion_designers/blob/main/Colab_notebooks_examen/wdt_spatialisation_lieux_d'%C3%A9tudes.ipynb)
 
 ### [](https://github.com/czeacach/fashion_designers/wiki/Images-%E2%80%90-Analyse-de-donn%C3%A9es)Images-Analyse de données de Wikidata
+-   [Images- Analyse de données](https://github.com/czeacach/fashion_designers/wiki/Images-%E2%80%90-Analyse-de-donn%C3%A9es)
+
 
