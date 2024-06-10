@@ -38,3 +38,6 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 -   [Affinage de la distribution des nationalités dans le temps](https://github.com/czeacach/fashion_designers/blob/main/Colab_notebooks_examen/Affinage_Distribution_nationalit%C3%A9s_fashiondesigners.ipynb)
 -   [Analyse de réseaux](https://github.com/czeacach/fashion_designers/blob/main/Colab_notebooks_examen/wdt_r%C3%A9seaux_relations_professionnelles_fashiondesigners.ipynb)
 -   [Analyse spatiale des lieux d'études](https://github.com/czeacach/fashion_designers/blob/main/Colab_notebooks_examen/wdt_spatialisation_lieux_d'%C3%A9tudes.ipynb)
+
+### [](https://github.com/czeacach/fashion_designers/wiki/Images-%E2%80%90-Analyse-de-donn%C3%A9es)Images-Analyse de données de Wikidata
+
