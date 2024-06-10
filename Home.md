@@ -25,4 +25,9 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 ### [](https://github.com/Sciences-historiques-numeriques/astronomers/wiki#r%C3%A9cup%C3%A9ration-et-analyse-de-donn%C3%A9es-existantes)Récupération et analyse de données existantes
 
 -   [Explorer DBpedia](https://github.com/czeacach/fashion_designers/wiki/Explorer-Dbpedia)
+-   [Explorer Wikidata](https://github.com/czeacach/fashion_designers/wiki/Explorer-Wikidata)
+-   [Requêtes Wikidata](https://github.com/czeacach/fashion_designers/wiki/Requ%C3%AAtes-Wikidata)
+
+Analyse des données de Wikidata (notebooks Python)
+
     
