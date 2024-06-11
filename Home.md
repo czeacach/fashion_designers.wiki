@@ -74,3 +74,13 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 -   [Images- Analyse de données](https://github.com/czeacach/fashion_designers/wiki/Images-%E2%80%90-Analyse-de-donn%C3%A9es)
 
 ## Conclusions
+
+La proportion de femme et d'hommes dans la population est homogène et reste stable dans le temps.(le genre ne semble pas être une propriété structurante)
+
+Les nationalités (pays de citoyenneté) et les régions de formation de la population évoluent au fil du temps, mais les l'Europe et l'Amérique du Nord sont toujours les régions les plus représentées, suivie par l'Asie dès les années 1950. (propriétés plutôt structurantes)
+
+
+Les réseaux réciproques entre créateurs.trices de mode qui se sont virtuellement côtoyés dans via leur formation, leur employeur ou leur appartenance à un groupe évoluent vers une plus grande densité, à partir des années 1950. Toutefois, des îlots denses (cliques) coexistent avec une multitudes de petites réseaux indépendants peu denses, auxquels ils sont peu ou pas reliés. On voit apparaître des individus intermédiaires dont le profil est 
+
+  
+
