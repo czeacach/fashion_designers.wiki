@@ -4,11 +4,21 @@ Ce projet vise à étudier les relations entre les changements intervenus dans l
 **_Autrement dit, il s'agir d'étudier l'évolution du champ de la mode, sous l'angle de la création, en s'intéressant spécifiquement aux créateurs et créatrices de mode ainsi qu'aux créations qu'ils/elles ont produites._**
 Il s'agira de voir dans quelle mesure l'évolution des créations de mode est-elle corrélée à l'évolution des propriétés des créateurs/trices de mode dans le champ.
 
+**On se posera les questions de recherche suivantes**:
+
+**Comment les propriétés des créateurs/créatrices de mode évoluent-elles au fil du temps?(générations, genre, nationalité, relations, lieux de formation). Certaines de ces variables sont-elles structurantes pour cette population?** 
+* _Y a-t-il plus de créateurs.trices de mode à certaines périodes?_
+* _Y a-t-il plus de femmes/d'hommes créateurs.trices de mode à certaines périodes?_
+* _Y a-t-il eu une évolution notable de l'origine géographique des créateurs/créatrices de mode?_
+* _Peut-on observer une intensification/diminution des relations réciproques entre les créateurs/créatrices de mode?_
+* _Peut-on observer une intensification/diminution des relations entre les créateurs/créatrices de mode et certaines institutions/groupes?_
+* _Des pôles de formation se sont-ils dessinés à certaines périodes? Si oui, où et quand ? Comment ont-ils évolué dans le temps?_
+
 La question du manque de diversité des profils des créateurs/trices de mode des maisons les plus prestigieuses a d'ailleurs récemment été soulevée par les médias, comme dans [cet article du _New-York Times_](https://www.nytimes.com/2023/10/11/style/designers-kering-diversity.html), dont l'image de couverture est représentée ci-dessous:
 
 ![Article du New York Times](https://static01.nyt.com/images/2023/10/10/fashion/KERING-WOMEN/KERING-WOMEN-jumbo.jpg?quality=75&auto=webp)
 
-Le titre de l'article **"Why is the industry going backward when it comes to diversity and designers?"** indiquerait qu'il y a eu par le passé plus de diversité dans leurs profils. Ce projet permet, entre autres, de vérifier cette affirmation.
+Le titre de l'article **"Why is the industry going backward when it comes to diversity and designers?"** indiquerait qu'il y a eu par le passé plus de diversité dans leurs profils. Ce projet permet, entre autres, d'apporter des éléments soutenant ou réfutant cette affirmation.
 
 ## Système d'information
 
@@ -32,14 +42,7 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 
 ### [](https://github.com/czeacach/fashion_designers/wiki#Analyse-de-donn%C3%A9es-de-Wikidata)Analyse des données de Wikidata (notebooks Python)
 
-**Questions de recherche**:
 
-**Comment les propriétés des créateurs/créatrices de mode évoluent-elles au fil du temps?(générations, genre, nationalité, relations, lieux de formation)** 
-* _Y a-t-il plus de créateurs.trices de mode à certaines périodes?_
-* _Y a-t-il plus de femmes/d'hommes créateurs.trices de mode à certaines périodes?_
-* _Y a-t-il eu une évolution notable de l'origine géographique des créateurs/créatrices de mode?_
-* _Peut-on observer une intensification/diminution des relations réciproques entre les créateurs/créatrices de mode?_
-* _Des pôles de formation se sont-ils dessinés à certaines périodes? Si oui, où et quand ? Comment ont-ils évolué dans le temps?_
 
  -   [Distribution des naissances dans le temps](https://github.com/czeacach/fashion_designers/blob/main/Colab_notebooks_examen/Distribution_naissances_fashiondesigners.ipynb)
 -   [Nationalités: analyse des données](https://github.com/czeacach/fashion_designers/blob/main/Colab_notebooks_examen/Analyse_nationalit%C3%A9s.ipynb)
