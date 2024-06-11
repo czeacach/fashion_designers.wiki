@@ -6,7 +6,7 @@ Il s'agira de voir dans quelle mesure l'évolution des créations de mode est co
 
 **On se posera les questions de recherche suivantes**:
 
-**Comment les propriétés des créateurs/créatrices de mode évoluent-elles au fil du temps?(générations, genre, nationalité, relations, lieux de formation). Certaines de ces variables sont-elles structurantes pour cette population?** 
+**Comment les propriétés des créateurs/créatrices de mode évoluent-elles au fil du temps?(générations, genre, nationalité, relations, type de formation, lieux de formation). Certaines de ces propriétés sont-elles structurantes pour cette population?** 
 * _Y a-t-il plus de créateurs.trices de mode à certaines périodes?_
 * _Y a-t-il plus de femmes/d'hommes créateurs.trices de mode à certaines périodes?_
 * _Y a-t-il eu une évolution notable de l'origine géographique des créateurs/créatrices de mode?_
@@ -14,13 +14,29 @@ Il s'agira de voir dans quelle mesure l'évolution des créations de mode est co
 * _Peut-on observer une intensification/diminution des relations entre les créateurs/créatrices de mode et certaines institutions/groupes?_
 * _Des pôles de formation se sont-ils dessinés à certaines périodes? Si oui, où et quand ? Comment ont-ils évolué dans le temps?_
 
+**Les questions pas explorées dans l'analyse de données**
 
+_(Par faute de temps)_
+
+* _Quelle(s) formation(s) ont suivi les créateurs/créatrices de mode? Dans quel domaine?_
+* _Les types de formation suivies par les créateurs/créatrices de mode ont-elles évolué dans le temps?_
+* _Quelles autres activités professionnelles ont-ils/elles poursuivi en dehors de la création de mode vestimentaire?_
+
+
+_(Par faute de données incomplètes ou inexistantes)_
+
+* _Quels changements (de style, de techniques, de type) peut-on observer dans la création de mode vestimentaire? ( Par exemple, y a-t-il eu une augmentation des créations de mode masculine au cours du temps? )_
+* _Ces changements sont-ils corrélés avec l'évolutions des propriétés des créateurs/créatrices de mode?_
+* _Des pôles de création se sont-ils dessinés à certaines périodes ? Si oui, où et quand ? Comment ont-ils évolués dans le temps?_
+
+**Lien avec l'actualité**
 
 La question du manque de diversité des profils des créateurs/trices de mode des maisons les plus prestigieuses a d'ailleurs récemment été soulevée par les médias, comme dans [cet article du _New-York Times_](https://www.nytimes.com/2023/10/11/style/designers-kering-diversity.html), dont l'image de couverture est représentée ci-dessous:
 
+Le titre de l'article **"Why is the industry going backward when it comes to diversity and designers?"** indiquerait qu'il y a eu par le passé plus de diversité dans leurs profils. Ce projet permet, entre autres, d'apporter des éléments soutenant ou réfutant ce postulat.
+
 ![Article du New York Times](https://static01.nyt.com/images/2023/10/10/fashion/KERING-WOMEN/KERING-WOMEN-jumbo.jpg?quality=75&auto=webp)
 
-Le titre de l'article **"Why is the industry going backward when it comes to diversity and designers?"** indiquerait qu'il y a eu par le passé plus de diversité dans leurs profils. Ce projet permet, entre autres, d'apporter des éléments soutenant ou réfutant cette affirmation.
 
 ## Système d'information
 
