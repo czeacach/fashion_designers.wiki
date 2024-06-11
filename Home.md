@@ -1,7 +1,7 @@
 # Le champ de la mode vestimentaire dans le monde, du 19e au 21e siècle
 
 Ce projet vise à étudier les relations entre les changements intervenus dans le domaine de la mode vestimentaire depuis le 19e siècle jusqu’à nos jours et la position des créateurs/créatrices de mode, en analysant la structure et les dynamiques de ce dernier.
-_Autrement dit, il s'agir d'étudier l'évolution du champ de la mode, sous l'angle de la création, en s'intéressant spécifiquement aux créateurs et créatrices de mode ainsi qu'aux créations qu'ils/elles ont produites._
+**_Autrement dit, il s'agir d'étudier l'évolution du champ de la mode, sous l'angle de la création, en s'intéressant spécifiquement aux créateurs et créatrices de mode ainsi qu'aux créations qu'ils/elles ont produites._**
 Il s'agira de voir dans quelle mesure l'évolution des créations de mode est-elle corrélée à l'évolution des propriétés des créateurs/trices de mode dans le champ.
 
 La question du manque de diversité des profils des créateurs/trices de mode des maisons les plus prestigieuses a d'ailleurs récemment été soulevée par les médias, comme dans [cet article du _New-York Times_](https://www.nytimes.com/2023/10/11/style/designers-kering-diversity.html), dont l'image de couverture est représentée ci-dessous:
