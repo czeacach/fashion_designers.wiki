@@ -1,5 +1,7 @@
 # Le champ de la mode vestimentaire dans le monde, du 19e au 21e siècle
 
+## Problématique et questions de recherche
+
 Ce projet vise à étudier les relations entre les changements intervenus dans le domaine de la mode vestimentaire depuis le 19e siècle jusqu’à nos jours et la position des créateurs/créatrices de mode, en analysant la structure et les dynamiques de ce dernier.
 **_Autrement dit, il s'agir d'étudier l'évolution du champ de la mode, sous l'angle de la création, en s'intéressant spécifiquement aux créateurs et créatrices de mode ainsi qu'aux créations qu'ils/elles ont produites._**
 Il s'agira de voir dans quelle mesure l'évolution des créations de mode est corrélée à l'évolution des propriétés des créateurs/trices de mode dans le champ.
@@ -38,7 +40,7 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 ![Article du New York Times](https://static01.nyt.com/images/2023/10/10/fashion/KERING-WOMEN/KERING-WOMEN-jumbo.jpg?quality=75&auto=webp)
 
 
-## Système d'information
+## Projet: modèle conceptuel, production  et analyse de données
 
 ### [](https://github.com/czeacach/fashion_designers/wiki/Probl%C3%A9matique-et-questionnement)Phase exploratoire
 
@@ -60,8 +62,6 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 
 ### [](https://github.com/czeacach/fashion_designers/wiki#Analyse-de-donn%C3%A9es-de-Wikidata)Analyse des données de Wikidata (notebooks Python)
 
-
-
  -   [Distribution des naissances dans le temps](https://github.com/czeacach/fashion_designers/blob/main/Colab_notebooks_examen/Distribution_naissances_fashiondesigners.ipynb)
 -   [Nationalités: analyse des données](https://github.com/czeacach/fashion_designers/blob/main/Colab_notebooks_examen/Analyse_nationalit%C3%A9s.ipynb)
 -   [Genres: analyse des données](https://github.com/czeacach/fashion_designers/blob/main/Colab_notebooks_examen/Analyse_genres.ipynb)
@@ -73,4 +73,4 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 ### [](https://github.com/czeacach/fashion_designers/wiki/Images-%E2%80%90-Analyse-de-donn%C3%A9es)Images-Analyse de données de Wikidata
 -   [Images- Analyse de données](https://github.com/czeacach/fashion_designers/wiki/Images-%E2%80%90-Analyse-de-donn%C3%A9es)
 
-
+## Conclusions
