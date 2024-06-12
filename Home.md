@@ -96,9 +96,11 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 
 * Importance du choix des catégories (modélisation) au moment de la production des données (régions du monde, périodes temporelles) --> importance de questionner les catégories.
 
-*Importance de la qualité des données pour répondre aux questions.
+* Importance de la qualité des données pour répondre aux questions.
 
 * Intérêt heuristique: voir des éléments invisibles à l'oeil nu.
+
+* Intérêt méthodologique: présenter des résultats sous la forme de modèles statistiques.
 
 * Déstablisation due au changement d'échelle: réflexe de vouloir revenir à l'individu, permet d'adopter un regard différent sur la discipline historique. 
  
