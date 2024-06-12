@@ -1,6 +1,6 @@
 ## Images analyse de réseaux
 
-[Relations personnes-organisations de l'ensemble de la population](https://drive.google.com/file/d/1Mfocn-5CX41YVJCIXHgYKI9YcfNrv6Nt/view?usp=drive_link)
+[Relations personnes-organisations pour la période 1801 à 1921 ](https://drive.google.com/file/d/1Mfocn-5CX41YVJCIXHgYKI9YcfNrv6Nt/view?usp=drive_link)
 
 [Relations personne-personne pour la période de 1801 à 1921](https://drive.google.com/file/d/1k-U4jRrcjTgcqiUVRYC0EhQwmaBAh9m6/view?usp=drive_link)
 
