@@ -73,7 +73,7 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 ### [](https://github.com/czeacach/fashion_designers/wiki/Images-%E2%80%90-Analyse-de-donn%C3%A9es)Images-Analyse de données de Wikidata
 -   [Images- Analyse de données](https://github.com/czeacach/fashion_designers/wiki/Images-%E2%80%90-Analyse-de-donn%C3%A9es)
 
-## Conclusions
+## Conclusions ( Résultats)
 
 * La proportion de femme et d'hommes dans la population est homogène et reste stable dans le temps. Toutefois, on remarque des que les effectifs d'hommes et de femmes varient plus dans certaines régions à certaines époques. On remarque ainsi que pour la génération née entre 1976 et 2000, la proportion d'hommes augmente pour l'Asie et décline pour l'Europe du Sud, tandis que la proportion de femme décline en Europe de l'Ouest et augmente en Amérique du Nord et surtout en Europe de l'Est.
 
@@ -91,6 +91,17 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 * Dans l'analyse des réseaux des institutions de formations par lesquelles sont passé.e.s les créateurs.trices de mode, on remarque que les institutions anglo-saxonne et princpalement étas-uniennes sont les plus connectées aux autres institutions et que les lieux de formations les plus connectés sont localisés dans les capitales de la mode(New York, Londres, Paris,...). On constate également le rôle d'"institutions préparatoires" particulièrement connectées, parce que beaucoup de créateurs.trices de mode y effectuent la première partie de leur formation( équivalent du BA).
 
 * On voit apparaître des individus qui jouent le rôle d'intermédiaires entre les deux cliques principales ou une clique et un réseau secondaire. Il s'agit de créateurs.trices de mode inconnus du grand public, mais reconnus à l'intérieur du champ.
+
+## Conclusions (Méthodologie)
+
+* Importance du choix des catégories (modélisation) au moment de la production des données (régions du monde, périodes temporelles) --> importance de questionner les catégories.
+
+*Importance de la qualité des données pour répondre aux questions.
+
+* Intérêt heuristique: voir des éléments invisibles à l'oeil nu.
+
+* Déstablisation due au changement d'échelle: réflexe de vouloir revenir à l'individu, permet d'adopter un regard différent sur la discipline historique. 
+ 
 
 
   
