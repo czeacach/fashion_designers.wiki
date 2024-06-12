@@ -82,7 +82,11 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 
 * Les réseaux réciproques entre créateurs.trices de mode/mais aussi entre créateur.trices et institutions évoluent vers une plus grande densité, à partir des années 1921. Toutefois, des îlots denses (cliques) coexistent avec une multitudes de petites réseaux indépendants peu denses, auxquels ils sont peu ou pas reliés et qu'on peut interpréter différemment. On y trouve  des réseaux nationaux/régionaux plus réduits, des réseaux de création moins commerciaux/avant-garde et également des outsiders du monde de la mode, dont la création de mode ne relève pas de leur activité principale (musiciens, célébrités). 
 
-* On voit apparaître des individus qui jouent le rôle d'intermédiaires entre les deux cliques principales ou une clique et un réseau secondaire.
+* Pour la période 1801-1921, on remarque que la création de mode était en lien avec le mouvement artistique de la Sécession viennoise, qui s'est intéressé au textile dans ses créations.
+
+Dans l'analyse des réseaux des institutions de formations par lesquelles sont passé.e.s les créateurs.trices de mode, on remarque que les institutions anglo-saxonne et princpalement étas-uniennes sont les plus connectées aux autres institutions et que les lieux de formations les plus connectés sont localisés dans les capitales de la mode(New York, Londres, Paris,...). On constate également le rôle d'"institutions préparatoires" particulièrement connectées, parce que beaucoup de créateurs.trices de mode y effectuent la première partie de leur formation( équivalent du BA).
+
+* On voit apparaître des individus qui jouent le rôle d'intermédiaires entre les deux cliques principales ou une clique et un réseau secondaire. Il s'agit de créateurs.trices de mode inconnus du grand public, mais reconnus à l'intérieur du champ.
 
 
   
