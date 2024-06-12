@@ -75,12 +75,15 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 
 ## Conclusions
 
-La proportion de femme et d'hommes dans la population est homogène et reste stable dans le temps.(le genre ne semble pas être une propriété structurante)
+* La proportion de femme et d'hommes dans la population est homogène et reste stable dans le temps.
 
-Les nationalités (pays de citoyenneté) et les régions de formation de la population évoluent au fil du temps, mais les l'Europe et l'Amérique du Nord sont toujours les régions les plus représentées, suivie par l'Asie dès les années 1950. (propriétés plutôt structurantes)
+* Les nationalités (pays de citoyenneté) et les régions de formation de la population évoluent au fil du temps, mais les changements n'affectent pas toutes les régions: l'Europe et l'Amérique du Nord sont toujours les régions les plus représentées, suivie par l'Asie dès les années 1950.
 
 
-Les réseaux réciproques entre créateurs.trices de mode qui se sont virtuellement côtoyés dans via leur formation, leur employeur ou leur appartenance à un groupe évoluent vers une plus grande densité, à partir des années 1950. Toutefois, des îlots denses (cliques) coexistent avec une multitudes de petites réseaux indépendants peu denses, auxquels ils sont peu ou pas reliés. On voit apparaître des individus intermédiaires dont le profil est 
+* Les réseaux réciproques entre créateurs.trices de mode/mais aussi entre créateur.trices et institutions évoluent vers une plus grande densité, à partir des années 1921. Toutefois, des îlots denses (cliques) coexistent avec une multitudes de petites réseaux indépendants peu denses, auxquels ils sont peu ou pas reliés et qu'on peut interpréter différemment. On y trouve  des réseaux nationaux/régionaux plus réduits, des réseaux de création moins commerciaux/avant-garde et également des outsiders du monde de la mode, dont la création de mode ne relève pas de leur activité principale (musiciens, célébrités). 
+
+* On voit apparaître des individus qui jouent le rôle d'intermédiaires entre les deux cliques principales ou une clique et un réseau secondaire.
+
 
   
 
