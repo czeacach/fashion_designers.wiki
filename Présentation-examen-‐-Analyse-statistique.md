@@ -96,6 +96,7 @@ A l'aide d'un tableau de contingence, on peut visualiser la dépendance entre de
 
 ***
 <img width="490" alt="image" src="https://github.com/czeacach/fashion_designers/assets/147306689/f88487f1-2fef-42cc-a462-8b91748aa872">
+
 ***
 
 **La p-value va nous permettre de rejeter ou accepter l’hypothèse d’indépendance.** En dessous de 5% (0.05), on considère que le p est suffisamment faible pour rejeter l’hypothèse d’indépendance ce qui revient à dire que les écarts observés dans le tableau ne sont pas dû au biais d’échantillonnage, et qu’il y a donc un lien entre nos deux variables.
