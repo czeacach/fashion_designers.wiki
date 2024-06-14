@@ -107,6 +107,8 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 
 * Importance de la qualité des données pour répondre aux questions.
 
+* Liens entre les résultats des différents carnets / carnet pouvant faciliter la catégorisation dans un autre carnet ( carte à points des naissances pour réaliser les catégories des régions de nationalité)
+
 * Intérêt heuristique: voir des éléments invisibles à l'oeil nu,  quantitatif peut être au service du qualitatif.
 
 * Intérêt méthodologique: présenter des résultats sous la forme de modèles statistiques.
