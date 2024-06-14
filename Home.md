@@ -73,6 +73,13 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 ### [](https://github.com/czeacach/fashion_designers/wiki/Images-%E2%80%90-Analyse-de-donn%C3%A9es)Images-Analyse de données de Wikidata
 -   [Images- Analyse de données](https://github.com/czeacach/fashion_designers/wiki/Images-%E2%80%90-Analyse-de-donn%C3%A9es)
 
+### Pages du wiki avec synthèse des résultats des diverses analyses
+
+- [Analyse statistique](https://github.com/czeacach/fashion_designers/wiki/Pr%C3%A9sentation-examen-%E2%80%90-Analyse-statistique)
+-  [Analyse de réseaux](https://github.com/czeacach/fashion_designers/wiki/Pr%C3%A9sentation-examen-%E2%80%90-Analyse-de-r%C3%A9seaux)
+- [Analyse géographique](https://github.com/czeacach/fashion_designers/wiki/Pr%C3%A9sentation-examen-%E2%80%90-Analyse-g%C3%A9ographique)
+
+
 ## Conclusions ( Résultats)
 
 * La proportion de femme et d'hommes dans la population est homogène et reste stable dans le temps. Toutefois, on remarque des que les effectifs d'hommes et de femmes varient plus dans certaines régions à certaines époques. On remarque ainsi que pour la génération née entre 1976 et 2000, la proportion d'hommes augmente pour l'Asie et décline pour l'Europe du Sud, tandis que la proportion de femme décline en Europe de l'Ouest et augmente en Amérique du Nord et surtout en Europe de l'Est.
