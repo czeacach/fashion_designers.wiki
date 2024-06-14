@@ -3,7 +3,7 @@
 ## Distribution des naissances et des genres dans le temps 
 
 ![image](https://github.com/czeacach/fashion_designers/assets/147306689/76307f8c-2af7-40b8-93d5-d20d083729c4)
-### Commentaire du diagramme à bâton représentant la distribution des années de naissance de l'effectif total
+**Commentaire du diagramme à bâton représentant la distribution des années de naissance de l'effectif total**
 
 **Effectif total = 3807 individus (= lignes) du dataframe**
 
@@ -11,11 +11,42 @@ On remarque que les effectifs croissent globalement jusqu'à 1985, puis on obser
 Il y'a donc eu moins de créateurs/trices de mode né.e.s entre 1985 et 2000. Peut-on l'expliquer par la conjoncture économique du début des années 2000 (crise des subprime) qui expliquerait une baisse dans les effectifs de cette profession certainement plus précaire et donc moins plebiscitée en temps de crise?
 
 ![image](https://github.com/czeacach/fashion_designers/assets/147306689/27bf3069-bc01-4a87-b6a2-b99aabc65772)
-### Commentaire du diagramme à barres représentant la distribution des années de naissance de l'effectif par période de 10 ans avec indication de la proportion des hommes et des femmes pour chaque période.
+**Commentaire du diagramme à barres représentant la distribution des années de naissance de l'effectif par période de 10 ans avec indication de la proportion des hommes et des femmes pour chaque période.**
 
 En ce qui concerne la distribution de la fréquence des genres, on constate que les femmes ont toujours représenté plus de la moitié ou la moitié des effectifs. Au 19e siècle, elles étaient majoritairement représentées, plus de 60%, puis au cours du 20e siècle, la fréquence relative varie entre 46% et 62%. Comme en Occident (dumoins) le domaine de la création/fabrication était un des seuls domaines où les femmes avaient la possibilité d'être professionnellement actives, ces résultats sont peu surprenants. 
 
 ## Distribution des nationalités (=country of citizenship) et des régions du monde des nationalités
+
+**Effectif total = 3807 individus (= lignes) du dataframe**
+
+ **Nombre de nationalités différentes: 164**
+
+### Répartition de la variable "nationalité" dans la population
+
+<img width="257" alt="image" src="https://github.com/czeacach/fashion_designers/assets/147306689/0f5dbe99-bacf-494f-8aa0-7ec72effd0b8">
+
+
+**On observe une très grande dispersion de la variable fréquence de nationalité**
+
+* 25% (premier quartile) : Le premier quartile est à 1. Cela signifie que 25% des nationalités sont présentes 1 fois.
+
+* 50% (deuxième quartile, médiane) : La médiane de la colonne 'freq' est de 3. Cela signifie que 50% des nationalités sont présentes 3 fois ou moins.
+
+* 75% (troisième quartile) : Le troisième quartile est à 13.25. Cela indique que 75% des nationalités sont présente moins que 13.25 fois.
+
+### Nationalités les plus représentées dans la population
+
+![image](https://github.com/czeacach/fashion_designers/assets/147306689/c63f1efd-9461-413f-8c5f-e3b7015dc2ef)
+
+**Commentaire**
+
+On observe que la nationalité de loin la plus représentée au sein de la population des créateurs.trices de mode est la nationalité étasunienne.
+Les autres nationalités les plus représentées proviennent toutes de pays européens excepté le Japon.On constate que ces pays sont également pour la plupart des pays reconnus dans l'industrie de la mode, puisqu'on y trouve des capitales de la mode ( Paris, Londres, Milan et New York), ainsi que Tokyo, une des nouvelles capitales de la mode.
+
+On vera grâce à l'analyse géographique, que les lieux de formation des créateurs/trices de mode se trouvent également le plus souvent dans ces pays. 
+
+
+
 
 
 
