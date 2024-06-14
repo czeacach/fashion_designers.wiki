@@ -1,4 +1,10 @@
-# Analyse statistique (variables: date de naissance, genre, nationalité) 
+# Analyse statistique (variables: date de naissance, genre, nationalité)
+Il s'agit d'une synthèse des résulats et observations  tirée des carnets suivants:
+* [Carnet - Distribution naissances](Colab_notebooks_examen/Distribution_naissances_fashiondesigners.ipynb)
+* [Carnet - Distribution des nationalités](Colab_notebooks_examen/Distribution_nationalités_fashiondesigners.ipynb)
+* [Carnet - Affinage de la distribution des nationalités](Colab_notebooks_examen/Affinage_Distribution_nationalités_fashiondesigners.ipynb)
+* [Carnet - Analyse des nationalités](Colab_notebooks_examen/Analyse_nationalités.ipynb)
+* [Carnet - Analyse des genres](Colab_notebooks_examen/Analyse_genres.ipynb)
 
 ## Distribution des naissances et des genres dans le temps 
 
@@ -8,7 +14,7 @@
 **Effectif total = 3807 individus (= lignes) du dataframe**
 
 On remarque que les effectifs croissent globalement jusqu'à 1985, puis on observe un déclin très important, avec une remontée en 2000.
-Il y'a donc eu moins de créateurs/trices de mode né.e.s entre 1985 et 2000. Peut-on l'expliquer par la conjoncture économique du début des années 2000 (crise des subprime) qui expliquerait une baisse dans les effectifs de cette profession certainement plus précaire et donc moins plebiscitée en temps de crise?
+Il y'a donc eu moins de créateurs/trices de mode né.e.s entre 1985 et 2000. Peut-on l'expliquer par la conjoncture économique du début des années 2000 (crise des subprimes) qui expliquerait une baisse dans les effectifs de cette profession certainement plus précaire et donc moins plebiscitée en temps de crise?
 
 ![image](https://github.com/czeacach/fashion_designers/assets/147306689/27bf3069-bc01-4a87-b6a2-b99aabc65772)
 **Commentaire du diagramme en barres représentant la distribution des années de naissance de l'effectif par période de 10 ans avec indication de la proportion des hommes et des femmes pour chaque période.**
@@ -45,11 +51,11 @@ En ce qui concerne la distribution de la fréquence des genres, on constate que 
 
 **Commentaire**
 
-*On observe que la nationalité de loin la plus représentée au sein de la population des créateurs.trices de mode est la nationalité étasunienne.
+* On observe que la nationalité de loin la plus représentée au sein de la population des créateurs.trices de mode est la nationalité étasunienne.
 
-*Les autres nationalités les plus représentées proviennent toutes de pays européens excepté le Japon.
+* Les autres nationalités les plus représentées proviennent toutes de pays européens excepté le Japon.
 
-*On constate que ces pays sont également pour la plupart des pays reconnus dans l'industrie de la mode, puisqu'on y trouve des capitales de la mode ( Paris, Londres, Milan et New York), ainsi que Tokyo, une des nouvelles capitales de la mode.
+* On constate que ces pays sont également pour la plupart des pays reconnus dans l'industrie de la mode, puisqu'on y trouve des capitales de la mode ( Paris, Londres, Milan et New York), ainsi que Tokyo, une des nouvelles capitales de la mode.
 
 On vera grâce à l'analyse géographique, que les lieux de formation des créateurs/trices de mode se trouvent également le plus souvent dans ces pays. 
 
