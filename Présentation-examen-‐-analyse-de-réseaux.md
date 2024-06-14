@@ -33,6 +33,14 @@ Les effectifs totaux sont répartis de la manière suivante par période:
 * 1921_1971:    1266
 * 1971_2021:    1129
 
+On étudie les réseaux liés à différents types de relations (educated at / member of / employer), toutefois les données concernant ces deux dernières propriétés étant incomplètes pour la majorité des effectifs, l'analyse se concentre surtout sur l'analyse des relations liées aux formations. 
+
+**Répartition des effectifs en fonction des propriétés **
+
+* educated_at:   2101
+* employer:   377
+* member_of:    189
+
 
 ## Evolution dans le temps des réseaux personne-organisation
 
@@ -75,9 +83,10 @@ Cette composante du graphe des relations personne-personne pour la période 1801
 
 * On voit qu'il existe certains réseaux importants(cliques) entourés d'une constellation de micro-réseaux.
 
-* On observe ici l'émergence de nouveaux acteurs dans le monde de la création de mode comme des actrices ou des stars de la téléréalité qui sont isolées des réseaux principaux (outsiders du champ) puisqu'elles n'ont pas de formation dans la mode et qu'il s'agit d'une activité professionnelle annexe. La formation dans le domaine de la mode semble être un élément structurant pour cette période.
+* On observe ici l'émergence de nouveaux acteurs dans le monde de la création de mode comme des actrices ou des stars de la téléréalité qui sont isolées des réseaux principaux (outsiders du champ) puisqu'elles n'ont pas de formation dans la mode et qu'il s'agit d'une activité professionnelle annexe. La formation dans le domaine de la mode semble être un élément structurant pour cette période. _Bien sûr, comme cette analyse de réseaux se concentre majoritairement sur les liens liés à la formation (propriété "educated at"), cela induit un biais majeur d'analyse. Comme ces personnes sont des célébrités, il est vraissemblable qu'elles sont connectés aux personnes formant ces cliques via d'autres types de réseaux._
 
 * Les intermédiaires (*brokers*), Mich Dulce et Hushidar Mortezaie, sont  des créateurs.trices de mode inconnus du grand public, mais reconnus au sein du champ qui ont tous les deux suivi une formation dans la mode et sont passé.e.s par les écoles les plus reconnues: Parsons School of Design et Central Saint Martin's.
+
 
 
 
