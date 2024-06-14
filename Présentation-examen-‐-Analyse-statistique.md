@@ -132,6 +132,19 @@ Valeur ≤ 0.2 Le résultat est faible. Bien que le résultat soit statistiqueme
 
 * On voit que l'Afrique est allignée avec la génération 1976-2000 puisqu'on l'a vu avec les résidus pondérés c'est dans cet génération que les effectifs augmentent considérablement. Idem pour l'Europe du Sud et la période 1901 et 1925.
 
+### Evolution notables des génération au niveau de la variable combinée:genre/région d'origine
+
+Après avoir réalisé un tableau de contingence et le test du Chi2, on a réalisé cette carte thermique qui représente les résidus pondérés
+
+![image](https://github.com/czeacach/fashion_designers/assets/147306689/2b4bff8d-8f88-4078-a304-228ea480fdf6)
+
+**Commentaire**
+
+* Pour la première moitié du 20e siècle, les variations les plus importantes concernent les hommes asiatiques pour le début du 19e siècle,qui sont moins représentés qu'attendu, les hommes d'Europe du Sud entre 1926 et 1950, plus représentés qu'attendu.
+
+* Pour la période 1976-2000, on observe des variations importantes de effectifs chez les femmes. Les femmes d'Europe de l'Est sont plus représentées qu'attendu et les femmes d'Europe de l'Ouest moins représentées qu'attendu.Il faudrait confirmer cette tendance avec la génération suivante.
+
+
 
 
 
