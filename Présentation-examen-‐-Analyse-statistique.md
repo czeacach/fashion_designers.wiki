@@ -59,6 +59,9 @@ En ce qui concerne la distribution de la fréquence des genres, on constate que 
 
 On vera grâce à l'analyse géographique, que les lieux de formation des créateurs/trices de mode se trouvent également le plus souvent dans ces pays. 
 
+_**NB**: il est important de noter que cette surepresentation de l'Europe et des Etats-Unis résulte en partie de la qualité des données, qui montre un biais eurocentré dans leur production._
+
+
 ### Pourcentage des continents des nationalités des créateurs.trices de mode par période de 25 ans (= génération)
 
 ![image](https://github.com/czeacach/fashion_designers/assets/147306689/8e879cf9-d8e9-4573-a4eb-048a9c9dc5bd)
