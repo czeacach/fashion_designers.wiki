@@ -57,7 +57,7 @@ Ainsi, outre les villes où l'on trouve de grands ports, les centres culturels i
 
 ### Répartition des effectifs des lieux d'études par génération
 
-**Grande dispersion de la variable "educated at"**
+
 ![image](https://github.com/czeacach/fashion_designers/assets/147306689/62fb8949-3612-46dd-8d38-64e3174f9f88)
 
 **Commentaires**
