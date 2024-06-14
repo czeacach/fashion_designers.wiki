@@ -1,0 +1,53 @@
+# Analyse de réseaux (relation personne-personne / relation personne-organisation)
+
+Il s'agit d'une synthèse des résulats et observations tirée du carnet suivant:
+[Carnet - Analyse de réseaux](wdt_réseaux_relations_professionnelles_fashiondesigners.ipynb)
+
+Ce carnet analyse les relations réciproques entre créateurs.trices de mode entre eux.elles et avec des organisations où ils ont travaillé, étudié ou auxquelles ils ont adhérés en temps que membre. Il s'efforce de répondre aux questions suivantes:
+
+* Peut-on observer une intensification/diminution des relations réciproques entre les créateurs/créatrices de mode?
+
+* Peut-on observer une intensification/diminution des relations entre les créateurs/créatrices de mode et certaines institutions/groupes?
+
+* Peut-on observer des institutions/personnes particulièrement connectées dans le domaine de la création de la mode?
+
+**NB:** *A cause de l'absence de données complètes portant sur la durée des relations entre personnes et entre personnes et institutions ( relations professionnelles, d'études ou membre d'un groupe), celles-ci ont été virtuellement reconstruites à l'aide d'une estimation de la durée des études et d'un emploi. On considère que les années d'études se déroulent entre 17 et 27 ans de la vie d'une personne de notre population et que la relation professionnelle dure de 28 à 64 ans de la vie d'une personne de notre population. Ce choix méthodologique induit donc un biais dans les résulats, qu'il faut interpréter avec nuance.*
+
+## Informations sur le dataframe servant de support à la création des graphes
+
+**Effectif total de la population = 2667 individus (= lignes) du dataframe**
+
+**Grande dispersion des années de naissances**
+
+![image](https://github.com/czeacach/fashion_designers/assets/147306689/faf4ca09-3237-45ec-a639-e08001a8b15e)
+
+Ce diagramme en violon montre que les années de naissance sont très dispersées et que le gros des effectifs se situe dans la deuxième moitié du 20e siècle. 
+
+**Choix des périodes**
+
+Ainsi, comme les effectifs sont très réduits pour le 19e siècle, j'ai décidé de faire courir la première période jusqu'en 1921, pour ensuite partager le reste de la population par des périodes de 50 ans.
+
+Les effectifs totaux sont répartis de la manière suivante par période:
+
+* 1801_1921:     272
+* 1921_1971:    1266
+* 1971_2021:    1129
+
+
+## Evolution dans le temps des réseaux personne-organisation
+
+### Réseaux personne organisation - période 1801-1921
+![image](https://github.com/czeacach/fashion_designers/assets/147306689/7c86a920-5a32-41fd-9d3d-89f846693bb3)
+
+### Réseaux personne organisation - période 1921-1971
+![image](https://github.com/czeacach/fashion_designers/assets/147306689/4339c0b4-e875-4eff-82b7-584410d12311)
+
+### Réseaux personne organisation - période 1971-2021
+![image](https://github.com/czeacach/fashion_designers/assets/147306689/54b79521-f434-4db6-9b21-64de0cb72f5d)
+
+**Commentaire**
+On remarque que les réseaux s'intensifient avec l'augmentation des effectifs, mais que la densité du graphe (= rapport entre le nombre de liens observés et le nombre de liens d'un graphe complet), reste faible (0,0133 pour la période 1801-1921 /  0.0029 pour la période 1921-1971 / 0.0036 pour la période 1971-2021.
+
+En effet, on observe des cliques coexistant avec des îlots peu ou pas connectés à celles-ci. Certain.e.s créateurs.trices de mode sont très connecté.e.s via certaines organisations, notamment les écoles les plus reconnues pour la période  1971-2021 (Central Saint Martins / Parsons School of design) alors que d'autres sont isolées de ces groupes.
+
+
