@@ -3,7 +3,7 @@
 ## Distribution des naissances et des genres dans le temps 
 
 ![image](https://github.com/czeacach/fashion_designers/assets/147306689/76307f8c-2af7-40b8-93d5-d20d083729c4)
-**Commentaire du diagramme à bâton représentant la distribution des années de naissance de l'effectif total**
+**Commentaire du diagramme en bâtons représentant la distribution des années de naissance de l'effectif total**
 
 **Effectif total = 3807 individus (= lignes) du dataframe**
 
@@ -11,7 +11,7 @@ On remarque que les effectifs croissent globalement jusqu'à 1985, puis on obser
 Il y'a donc eu moins de créateurs/trices de mode né.e.s entre 1985 et 2000. Peut-on l'expliquer par la conjoncture économique du début des années 2000 (crise des subprime) qui expliquerait une baisse dans les effectifs de cette profession certainement plus précaire et donc moins plebiscitée en temps de crise?
 
 ![image](https://github.com/czeacach/fashion_designers/assets/147306689/27bf3069-bc01-4a87-b6a2-b99aabc65772)
-**Commentaire du diagramme à barres représentant la distribution des années de naissance de l'effectif par période de 10 ans avec indication de la proportion des hommes et des femmes pour chaque période.**
+**Commentaire du diagramme en barres représentant la distribution des années de naissance de l'effectif par période de 10 ans avec indication de la proportion des hommes et des femmes pour chaque période.**
 
 En ce qui concerne la distribution de la fréquence des genres, on constate que les femmes ont toujours représenté plus de la moitié ou la moitié des effectifs. Au 19e siècle, elles étaient majoritairement représentées, plus de 60%, puis au cours du 20e siècle, la fréquence relative varie entre 46% et 62%. Comme en Occident (dumoins) le domaine de la création/fabrication était un des seuls domaines où les femmes avaient la possibilité d'être professionnellement actives, ces résultats sont peu surprenants. 
 
@@ -74,6 +74,43 @@ On voit que la distribution des naissances par période de 10 ans par fréquence
 
 On constate que l'Europe de l'Est est la moins représentée, sauf pour la période 1826-1850 (empire austro-hongrois, mouvements artisitiques à Vienne).
 A partir du 20e siècle, on constate une répartition homogène entre l'Europe du Sud, de l'Ouest et du Nord avec un léger déclin de l'Europe du Sud à partir de 1976, au profit de l'Europe de l'Est.
+
+### Evolutions notables des effectifs des régions des nationalités des créateurs.trices de mode
+
+A l'aide d'un tableau de contingence, on peut visualiser la dépendance entre deux variables qualitatives observées sur une même population (ici générations et régions des nationalités).
+
+**Effectifs totaux = 2661**
+
+<img width="422" alt="image" src="https://github.com/czeacach/fashion_designers/assets/147306689/92b4f258-fdcd-47dc-9592-d2849760fdcd">
+
+Pour mesurer la dépendance entre ces deux variables on utilise se tableau pour réaliser le test statistique du Chi2 qui permet de tester l'hypothèse 0, selon laquelle les deux variables seraient indépendantes.
+
+
+<img width="490" alt="image" src="https://github.com/czeacach/fashion_designers/assets/147306689/f88487f1-2fef-42cc-a462-8b91748aa872">
+
+**La p-value va nous permettre de rejeter ou accepter l’hypothèse d’indépendance. E**n dessous de 5% (0.05), on considère que le p est suffisamment faible pour rejeter l’hypothèse d’indépendance ce qui revient à dire que les écarts observés dans le tableau ne sont pas dû au biais d’échantillonnage, et qu’il y a donc un lien entre nos deux variables.
+
+**la p-value est très faible, on peut donc rejeter l'hypothèse d'indépendance, les deux variables sont corrélées.**
+
+Le test de Cramer sert à calculer l’intensité du lien entre les deux variables étudiées
+
+Valeur ≤ 0.2 Le résultat est faible. Bien que le résultat soit statistiquement significatif, les variables ont un lien d'association faible.
+
+**Le test de Cramer indique les variables ont un lien d'association faible**
+
+![image](https://github.com/czeacach/fashion_designers/assets/147306689/d872c704-a99c-4019-b2a0-54fb4ac1cb5b)
+
+**Commentaire de la carte thermique qui contient les résidus pondérés ( = écarts entre les fréquences attendues et observées)**
+
+* On observe peu de changements drastiques entre les nationalités des créateurs.trices de mode entre les différentes générations. Les seules régions où l'on remarque des changements notables sont l'Afrique, le Sud de l'Europe et, dans une moindre mesure, l'Asie.
+
+* Les effectifs de créateurs.trices de mode augmentent drastiquement en ce qui concerne l'Afrique pour la période 1976-2000. Toutefois, attention à la faiblesse des effectifs pour la période 1901-1925 qui peut avoir contribué à augmenté cette tendance.
+
+* Les effectifs de l'Europe du Sud augmentent dans la première moitié du 20e siècle puis déclinent, surtout à partir de 1976.
+
+* Pour l'Asie, on constate qu'il y a moins de créateurs.trices de mode au début du 20e siècle et que les effectifs augementent à partir des années 1950.
+
+
 
 
 
