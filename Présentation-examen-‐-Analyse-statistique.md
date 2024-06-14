@@ -45,8 +45,11 @@ En ce qui concerne la distribution de la fréquence des genres, on constate que 
 
 **Commentaire**
 
-On observe que la nationalité de loin la plus représentée au sein de la population des créateurs.trices de mode est la nationalité étasunienne.
-Les autres nationalités les plus représentées proviennent toutes de pays européens excepté le Japon.On constate que ces pays sont également pour la plupart des pays reconnus dans l'industrie de la mode, puisqu'on y trouve des capitales de la mode ( Paris, Londres, Milan et New York), ainsi que Tokyo, une des nouvelles capitales de la mode.
+*On observe que la nationalité de loin la plus représentée au sein de la population des créateurs.trices de mode est la nationalité étasunienne.
+
+*Les autres nationalités les plus représentées proviennent toutes de pays européens excepté le Japon.
+
+*On constate que ces pays sont également pour la plupart des pays reconnus dans l'industrie de la mode, puisqu'on y trouve des capitales de la mode ( Paris, Londres, Milan et New York), ainsi que Tokyo, une des nouvelles capitales de la mode.
 
 On vera grâce à l'analyse géographique, que les lieux de formation des créateurs/trices de mode se trouvent également le plus souvent dans ces pays. 
 
