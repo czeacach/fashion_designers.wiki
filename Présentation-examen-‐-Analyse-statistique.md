@@ -23,7 +23,12 @@ En ce qui concerne la distribution de la fréquence des genres, on constate que 
 
 ### Répartition de la variable "nationalité" dans la population
 
+***
+
 <img width="257" alt="image" src="https://github.com/czeacach/fashion_designers/assets/147306689/0f5dbe99-bacf-494f-8aa0-7ec72effd0b8">
+
+
+***
 
 
 **On observe une très grande dispersion de la variable fréquence de nationalité**
@@ -81,14 +86,19 @@ A l'aide d'un tableau de contingence, on peut visualiser la dépendance entre de
 
 **Effectifs totaux = 2661**
 
+***
+
 <img width="422" alt="image" src="https://github.com/czeacach/fashion_designers/assets/147306689/92b4f258-fdcd-47dc-9592-d2849760fdcd">
 
-Pour mesurer la dépendance entre ces deux variables on utilise se tableau pour réaliser le test statistique du Chi2 qui permet de tester l'hypothèse 0, selon laquelle les deux variables seraient indépendantes.
+***
 
+*Pour mesurer la dépendance entre ces deux variables on utilise se tableau pour réaliser le test statistique du Chi2 qui permet de tester l'hypothèse 0, selon laquelle les deux variables seraient indépendantes.*
 
+***
 <img width="490" alt="image" src="https://github.com/czeacach/fashion_designers/assets/147306689/f88487f1-2fef-42cc-a462-8b91748aa872">
+***
 
-**La p-value va nous permettre de rejeter ou accepter l’hypothèse d’indépendance. E**n dessous de 5% (0.05), on considère que le p est suffisamment faible pour rejeter l’hypothèse d’indépendance ce qui revient à dire que les écarts observés dans le tableau ne sont pas dû au biais d’échantillonnage, et qu’il y a donc un lien entre nos deux variables.
+**La p-value va nous permettre de rejeter ou accepter l’hypothèse d’indépendance.** En dessous de 5% (0.05), on considère que le p est suffisamment faible pour rejeter l’hypothèse d’indépendance ce qui revient à dire que les écarts observés dans le tableau ne sont pas dû au biais d’échantillonnage, et qu’il y a donc un lien entre nos deux variables.
 
 **la p-value est très faible, on peut donc rejeter l'hypothèse d'indépendance, les deux variables sont corrélées.**
 
@@ -97,6 +107,7 @@ Le test de Cramer sert à calculer l’intensité du lien entre les deux variabl
 Valeur ≤ 0.2 Le résultat est faible. Bien que le résultat soit statistiquement significatif, les variables ont un lien d'association faible.
 
 **Le test de Cramer indique les variables ont un lien d'association faible**
+
 
 ![image](https://github.com/czeacach/fashion_designers/assets/147306689/d872c704-a99c-4019-b2a0-54fb4ac1cb5b)
 
@@ -116,9 +127,9 @@ Valeur ≤ 0.2 Le résultat est faible. Bien que le résultat soit statistiqueme
 
 **Commentaire de la carte factorielle**
 
-On constate que l'Amérique du Nord, du Sud, le Nord de l'Europe et l'Europe de l'Ouest ne varient presque pas au fil des générations. En effet il sont placé presque à 0 sur l'axe des x qui vaut 80% de la variance.
+* On constate que l'Amérique du Nord, du Sud, le Nord de l'Europe et l'Europe de l'Ouest ne varient presque pas au fil des générations. En effet il sont placé presque à 0 sur l'axe des x qui vaut 80% de la variance.
 
-On voit que l'Afrique est allignée avec la génération 1976-2000 puisqu'on l'a vu avec les résidus pondérés c'est dans cet génération que les effectifs augmentent considérablement. Idem pour l'Europe du Sud et la période 1901 et 1925.
+* On voit que l'Afrique est allignée avec la génération 1976-2000 puisqu'on l'a vu avec les résidus pondérés c'est dans cet génération que les effectifs augmentent considérablement. Idem pour l'Europe du Sud et la période 1901 et 1925.
 
 
 
