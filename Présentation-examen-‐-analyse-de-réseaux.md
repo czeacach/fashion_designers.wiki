@@ -35,7 +35,7 @@ Les effectifs totaux sont répartis de la manière suivante par période:
 
 On étudie les réseaux liés à différents types de relations (educated at / member of / employer), toutefois les données concernant ces deux dernières propriétés étant incomplètes pour la majorité des effectifs, l'analyse se concentre surtout sur l'analyse des relations liées aux formations. 
 
-**Répartition des effectifs en fonction des propriétés **
+**Répartition des effectifs en fonction des propriétés**
 
 * educated_at:   2101
 * employer:   377
