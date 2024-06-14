@@ -49,7 +49,7 @@ Les effectifs totaux sont répartis de la manière suivante par période:
 
 * On remarque que les réseaux s'intensifient avec l'augmentation des effectifs, mais que la densité du graphe (= rapport entre le nombre de liens observés et le nombre de liens d'un graphe complet), reste faible: 0,0133 pour la période 1801-1921 /  0.0029 pour la période 1921-1971 / 0.0036 pour la période 1971-2021.
 
-* En effet, on observe des cliques coexistant avec des îlots peu ou pas connectés à celles-ci. Certain.e.s créateurs.trices de mode sont très connecté.e.s via certaines organisations, notamment les écoles les plus reconnues pour la période  1971-2021 (Central Saint Martins / Parsons School of design) alors que d'autres sont isolées de ces groupes.
+* En effet, on observe des cliques coexistant avec des îlots peu ou pas connectés à celles-ci. Certain.e.s créateurs.trices de mode sont très connecté.e.s via certaines organisations, notamment les écoles les plus reconnues pour la période  1971-2021 (Central Saint Martins / Parsons School of design) alors que d'autres sont isolé.e.s de ces groupes.
 
 ## Analyse des réseaux personne-personne
 
@@ -58,10 +58,15 @@ Les effectifs totaux sont répartis de la manière suivante par période:
 ![image](https://github.com/czeacach/fashion_designers/assets/147306689/8714a1b4-2db0-44da-adb4-ad75ae35eae4)
 
 **Commentaire**
-Cette composante du graphe des relations personne-personne pour la période 1801-1921 permet de visualiser les réseaux viennois liés à la création de mode. On constate l'omniprésence de l'Université d'Arts appliqués de Vienne et du mouvement de la Sécession viennoise, qui s'est intéressée au textile.
+Cette composante du graphe des relations personne-personne pour la période 1801-1921 permet de visualiser les réseaux viennois liés à la création de mode. On constate l'omniprésence de l'Université d'Arts appliqués de Vienne et du mouvement de la Sécession viennoise, qui a réalisé des créations textiles.
 
 ### Période 1971-2021
 
+[Lien vers la visualisation du graphe en format html](file:///G:/Mon%20Drive/dossier%20de%20travail/Images_analyse/graph2.html)
+
+<img width="411" alt="image" src="https://github.com/czeacach/fashion_designers/assets/147306689/7b16e728-01e2-49f7-b76d-7325e4fb882e">
+
+![image](https://github.com/czeacach/fashion_designers/assets/147306689/12177a50-8c4f-4127-a831-0a6d26a6326f)
 
 **Commentaire**
 
