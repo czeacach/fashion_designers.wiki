@@ -45,6 +45,38 @@ Les autres nationalités les plus représentées proviennent toutes de pays euro
 
 On vera grâce à l'analyse géographique, que les lieux de formation des créateurs/trices de mode se trouvent également le plus souvent dans ces pays. 
 
+### Pourcentage des continents des nationalités des créateurs.trices de mode par période de 25 ans (= génération)
+
+![image](https://github.com/czeacach/fashion_designers/assets/147306689/8e879cf9-d8e9-4573-a4eb-048a9c9dc5bd)
+
+**Commentaire**
+
+On voit que la distribution des naissances par période de 10 ans par fréquence de continent de nationalité est homogène dans le temps, mais que, tout comme pour les nationalités, les modalités de variables sont réparties inégalement avec une présence plus massive de l'Europe, de l'Amérique du Nord et de l'Asie.
+
+* On remarque que l'Europe reste le principal continent de nationalité des créateurs et créatrices de mode au cours du 19e et du 20e siècle.
+
+* L'Amérique du Nord reste également omniprésente depuis le 19e siècle.
+
+* L'Asie émerge à partir des années 1930.
+
+
+**NB:** **Après une première analyse sur 7 continents (Amérique du Nord, Amériquedu Sud, Afrique, Océanie, Afrique, Asie, Europe), il a été nécessaire de réaliser une analyse plus fine en découpant l'Europe en plusieurs régions**, car ce continent était très majoritairement représenté dans l'ensemble des générations. J'ai choisi d'employer les divisions des régions d'Europe proposées par le schéma géographique des Nations Unies, créé pour l'analyse statistique. Ces régions sont les suivantes: Europe du Nord, Europe de l'Ouest, Europe de l'Est, Europe du Sud(voir image ci-dessous)
+
+![image](https://github.com/czeacach/fashion_designers/assets/147306689/472e857b-9369-4b8a-84ef-e60a15528383)
+
+
+**NB:** **Le choix des catégories crée des biais d'analyse** --> par ex. le Moyen-Orient est classé dans l'Asie, il serait judicieux d'affiner en utilisant des catégories plus fines au niveaux d'autres régions du monde également.
+
+
+![image](https://github.com/czeacach/fashion_designers/assets/147306689/d81eec94-93c7-412a-8282-76d65ef2c3f1)
+
+**Commentaire**
+
+On constate que l'Europe de l'Est est la moins représentée, sauf pour la période 1826-1850 (empire austro-hongrois, mouvements artisitiques à Vienne).
+A partir du 20e siècle, on constate une répartition homogène entre l'Europe du Sud, de l'Ouest et du Nord avec un léger déclin de l'Europe du Sud à partir de 1976, au profit de l'Europe de l'Est.
+
+
+
 
 
 
