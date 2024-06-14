@@ -65,7 +65,7 @@ Ainsi, outre les villes où l'on trouve de grands ports, les centres culturels i
 
 * On constate une augmentation nette après la Seconde Guerre mondiale. Cela pourait s'expliquer par le changement des modes de consommations pendant les Trentes glorieuses et donc une demande supérieure en vêtements et donc la création de formations spécifiques? Toutefois, il faudrait faire un travail de classement des établissements de formation par classe pour s'en assurer, car plusieurs d'entre eux relèvent du domaine des arts et pas nécessairement de l'industrie. Cela pourrait aussi s'expliquer par une certaine démocratisation des études après la Seconde Guerre mondiale.
 
-_**NB:** Pour le 19e siècle, il ne faut pas oublier que les données de notre populatation est certainement incomplète et que les lieux de formation des créateurs.trices de mode ne sont pas nécessairement renseignés, d'autant plus qu'il s'agissait probablement d'autres formes de formation, plutôt sous la forme d'un apprentissage chez un tailleur ou une couturière._
+_**NB:** Pour le 19e siècle, il ne faut pas oublier que les données de notre population est certainement incomplète et que les lieux de formation des créateurs.trices de mode ne sont pas nécessairement renseignés, d'autant plus qu'ils/elles effectuaient probablement d'autres formes de formation, plutôt sous la forme d'un apprentissage chez un tailleur ou une couturière._
 
 
 ### Commentaire carte à point (évolution des lieux d'études) (vision diachronique)
@@ -88,8 +88,7 @@ _**NB:** Pour le 19e siècle, il ne faut pas oublier que les données de notre p
 
 <img width="576" alt="image" src="https://github.com/czeacach/fashion_designers/assets/147306689/a5c624cb-58cb-41c0-b462-683b6ba71bf7">
 
-
-* Durant cette période, on observe que l'Europe du Sud et de l'Est deviennent des régions de formation pour les créateurs et créatrices de mode. Le Moyen-Orient émerge également comme nouveau lieu de formation et en Asie, l'Inde, ce qui peut s'expliquer par l'Indépendance de l'Inde et la création de l'Etat d'Israël. 
+* Durant cette période, on observe que l'Europe du Sud et l'Europe centrale deviennent des régions de formation pour les créateurs et créatrices de mode. Le Moyen-Orient émerge également comme nouveau lieu de formation et en Asie, l'Inde, ce qui peut s'expliquer par l'Indépendance de l'Inde et la création de l'Etat d'Israël. 
 
 * Le Japon s'affirme comme pôle de formation après la Seconde Guerre mondiale.
 
@@ -97,15 +96,14 @@ _**NB:** Pour le 19e siècle, il ne faut pas oublier que les données de notre p
 
 <img width="578" alt="image" src="https://github.com/czeacach/fashion_designers/assets/147306689/521db615-95f4-40c0-8096-979c67a342f7">
 
-* Pour la génération des créateurs et créatrices de mode né.e.s après la Seconde Guerre mondiale, l'Europe du Nord (Royaume-Uni, Belgique, Pays-Bas) émerge comme pôle majeur de la formation.
+* Pour la génération des créateurs et créatrices de mode né.e.s après la Seconde Guerre mondiale, l'Europe du Nord (Royaume-Uni, Belgique, Pays-Bas) s'affirme comme pôle majeur de la formation.
 
-* Quelques lieux de formation commencent d'apparaitre en Afrique, en Amérique latine et en Océanie.
+* Quelques lieux de formation commencent à apparaitre en Afrique, en Amérique latine et en Océanie.
 
-**(Période 1976-2000 --> Etudes env. 1996-2020)**
+**(Génération née entre 1976-2000 --> Etudes env. 1996-2020)**
 
 <img width="576" alt="image" src="https://github.com/czeacach/fashion_designers/assets/147306689/a4980ed8-96c4-48e5-8616-ad3c71efd675">
 
-
-* Pour cette génération deux nouveaux pôles de formation émergent: la côte Ouest de l'Afrique ( Nigeria et Ghana) et la côte Ouest des Etats-Unis. Les principaux pôles de formation restent l'Europe du Nord et la côte Est des Etats-Unis
+* Pour cette génération un nouveau pôle de formation émerge: la côte Ouest de l'Afrique (Nigeria et Ghana). La côte Ouest des Etats-Unis s'affirme comme un pôle de formation important. Les principaux pôles de formation restent l'Europe du Nord et la côte Est des Etats-Unis
 
 
