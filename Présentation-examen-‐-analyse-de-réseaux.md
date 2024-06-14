@@ -46,8 +46,9 @@ Les effectifs totaux sont répartis de la manière suivante par période:
 ![image](https://github.com/czeacach/fashion_designers/assets/147306689/54b79521-f434-4db6-9b21-64de0cb72f5d)
 
 **Commentaire**
-On remarque que les réseaux s'intensifient avec l'augmentation des effectifs, mais que la densité du graphe (= rapport entre le nombre de liens observés et le nombre de liens d'un graphe complet), reste faible (0,0133 pour la période 1801-1921 /  0.0029 pour la période 1921-1971 / 0.0036 pour la période 1971-2021.
 
-En effet, on observe des cliques coexistant avec des îlots peu ou pas connectés à celles-ci. Certain.e.s créateurs.trices de mode sont très connecté.e.s via certaines organisations, notamment les écoles les plus reconnues pour la période  1971-2021 (Central Saint Martins / Parsons School of design) alors que d'autres sont isolées de ces groupes.
+* On remarque que les réseaux s'intensifient avec l'augmentation des effectifs, mais que la densité du graphe (= rapport entre le nombre de liens observés et le nombre de liens d'un graphe complet), reste faible (0,0133 pour la période 1801-1921 /  0.0029 pour la période 1921-1971 / 0.0036 pour la période 1971-2021.
+
+* En effet, on observe des cliques coexistant avec des îlots peu ou pas connectés à celles-ci. Certain.e.s créateurs.trices de mode sont très connecté.e.s via certaines organisations, notamment les écoles les plus reconnues pour la période  1971-2021 (Central Saint Martins / Parsons School of design) alors que d'autres sont isolées de ces groupes.
 
 
