@@ -100,6 +100,7 @@ Valeur ≤ 0.2 Le résultat est faible. Bien que le résultat soit statistiqueme
 
 ![image](https://github.com/czeacach/fashion_designers/assets/147306689/d872c704-a99c-4019-b2a0-54fb4ac1cb5b)
 
+
 **Commentaire de la carte thermique qui contient les résidus pondérés ( = écarts entre les fréquences attendues et observées)**
 
 * On observe peu de changements drastiques entre les nationalités des créateurs.trices de mode entre les différentes générations. Les seules régions où l'on remarque des changements notables sont l'Afrique, le Sud de l'Europe et, dans une moindre mesure, l'Asie.
@@ -111,7 +112,13 @@ Valeur ≤ 0.2 Le résultat est faible. Bien que le résultat soit statistiqueme
 * Pour l'Asie, on constate qu'il y a moins de créateurs.trices de mode au début du 20e siècle et que les effectifs augementent à partir des années 1950.
 
 
+![image](https://github.com/czeacach/fashion_designers/assets/147306689/0d465d32-8382-4836-9ae8-6631a5aa581d)
 
+**Commentaire de la carte factorielle**
+
+On constate que l'Amérique du Nord, du Sud, le Nord de l'Europe et l'Europe de l'Ouest ne varient presque pas au fil des générations. En effet il sont placé presque à 0 sur l'axe des x qui vaut 80% de la variance.
+
+On voit que l'Afrique est allignée avec la génération 1976-2000 puisqu'on l'a vu avec les résidus pondérés c'est dans cet génération que les effectifs augmentent considérablement. Idem pour l'Europe du Sud et la période 1901 et 1925.
 
 
 
