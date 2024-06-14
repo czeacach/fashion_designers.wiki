@@ -31,7 +31,7 @@ En ce qui concerne la distribution de la fréquence des genres, on constate que 
 ***
 
 
-**On observe une très grande dispersion de la variable fréquence de nationalité**
+**On observe une très grande dispersion de la variable nationalité**
 
 * 25% (premier quartile) : Le premier quartile est à 1. Cela signifie que 25% des nationalités sont présentes 1 fois.
 
@@ -77,12 +77,12 @@ On voit que la distribution des naissances par période de 10 ans par fréquence
 
 **Commentaire**
 
-On constate que l'Europe de l'Est est la moins représentée, sauf pour la période 1826-1850 (empire austro-hongrois, mouvements artisitiques à Vienne).
+On constate que l'Europe de l'Est est la moins représentée, sauf pour la période 1826-1850 (empire austro-hongrois, mouvements artisitiques à Vienne?).
 A partir du 20e siècle, on constate une répartition homogène entre l'Europe du Sud, de l'Ouest et du Nord avec un léger déclin de l'Europe du Sud à partir de 1976, au profit de l'Europe de l'Est.
 
 ### Evolutions notables des effectifs des régions des nationalités des créateurs.trices de mode
 
-A l'aide d'un tableau de contingence, on peut visualiser la dépendance entre deux variables qualitatives observées sur une même population (ici générations et régions des nationalités).
+*A l'aide d'un tableau de contingence, on peut visualiser la dépendance entre deux variables qualitatives observées sur une même population (ici générations et région de nationalité).*
 
 **Effectifs totaux = 2661**
 
@@ -99,15 +99,13 @@ A l'aide d'un tableau de contingence, on peut visualiser la dépendance entre de
 
 ***
 
-**La p-value va nous permettre de rejeter ou accepter l’hypothèse d’indépendance.** En dessous de 5% (0.05), on considère que le p est suffisamment faible pour rejeter l’hypothèse d’indépendance ce qui revient à dire que les écarts observés dans le tableau ne sont pas dû au biais d’échantillonnage, et qu’il y a donc un lien entre nos deux variables.
+*La p-value va nous permettre de rejeter ou accepter l’hypothèse d’indépendance. En dessous de 5% (0.05), on considère que le p est suffisamment faible pour rejeter l’hypothèse d’indépendance ce qui revient à dire que les écarts observés dans le tableau ne sont pas dû au biais d’échantillonnage, et qu’il y a donc un lien entre nos deux variables.*
 
 **la p-value est très faible, on peut donc rejeter l'hypothèse d'indépendance, les deux variables sont corrélées.**
 
-Le test de Cramer sert à calculer l’intensité du lien entre les deux variables étudiées
+*Le test de Cramer sert à calculer l’intensité du lien entre les deux variables étudiées*
 
-Valeur ≤ 0.2 Le résultat est faible. Bien que le résultat soit statistiquement significatif, les variables ont un lien d'association faible.
-
-**Le test de Cramer indique les variables ont un lien d'association faible**
+Si la valeur est égale ou inférieure à 0.2, Le résultat est faible. Bien que le résultat soit statistiquement significatif, les variables ont un lien d'association faible. **La valeur du test de Cramer étant ici de 0.14, il nous indique que les variables ont un lien d'association faible**
 
 
 ![image](https://github.com/czeacach/fashion_designers/assets/147306689/d872c704-a99c-4019-b2a0-54fb4ac1cb5b)
