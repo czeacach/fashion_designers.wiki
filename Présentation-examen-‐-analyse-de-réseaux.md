@@ -62,11 +62,14 @@ Cette composante du graphe des relations personne-personne pour la période 1801
 
 ### Période 1971-2021
 
-[Lien vers la visualisation du graphe en format html](file:///G:/Mon%20Drive/dossier%20de%20travail/Images_analyse/graph2.html)
+[Lien vers la visualisation du graphe en format html](https://drive.google.com/file/d/1G8FzN5rKZBVFcxXGv2dm4jVR51lreDUY/view)
 
 <img width="411" alt="image" src="https://github.com/czeacach/fashion_designers/assets/147306689/7b16e728-01e2-49f7-b76d-7325e4fb882e">
 
-![image](https://github.com/czeacach/fashion_designers/assets/147306689/12177a50-8c4f-4127-a831-0a6d26a6326f)
+<img width="391" alt="image" src="https://github.com/czeacach/fashion_designers/assets/147306689/e8fea3b8-b504-44ac-93d1-0cc36f79346d">
+
+<img width="244" alt="image" src="https://github.com/czeacach/fashion_designers/assets/147306689/7480e160-ae91-4ed3-a4a9-754440ff0688">
+
 
 **Commentaire**
 
@@ -74,7 +77,7 @@ Cette composante du graphe des relations personne-personne pour la période 1801
 
 * On observe ici l'émergence de nouveaux acteurs dans le monde de la création de mode comme des actrices ou des stars de la téléréalité qui sont isolées des réseaux principaux (outsiders du champ) puisqu'elles n'ont pas de formation dans la mode et qu'il s'agit d'une activité professionnelle annexe. La formation dans le domaine de la mode semble être un élément structurant pour cette période.
 
-* Les intermédiaires (**brokers**), Mich Dulce et Hushidar Mortezaie, sont  des créateurs.trices de mode inconnus du grand public, mais reconnus au sein du champ qui ont tous les deux suivi une formation dans la mode et sont passé.e.s par les écoles les plus reconnues: Parsons School of Design et Central Saint Martin's.
+* Les intermédiaires (*brokers*), Mich Dulce et Hushidar Mortezaie, sont  des créateurs.trices de mode inconnus du grand public, mais reconnus au sein du champ qui ont tous les deux suivi une formation dans la mode et sont passé.e.s par les écoles les plus reconnues: Parsons School of Design et Central Saint Martin's.
 
 
 
