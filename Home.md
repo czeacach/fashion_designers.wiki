@@ -103,17 +103,19 @@ Le titre de l'article **"Why is the industry going backward when it comes to div
 
 ## Conclusions (Méthodologie)
 
-* Importance du choix des catégories (modélisation) au moment de la production des données (régions du monde, périodes temporelles) --> importance de questionner les catégories.
+* **Importance du choix des catégories (modélisation) au moment de la production des données (régions du monde, périodes temporelles) --> importance de questionner les catégories.**
 
 * Importance de la qualité des données pour répondre aux questions.
 
-* Liens entre les résultats des différents carnets / carnet pouvant faciliter la catégorisation dans un autre carnet ( carte à points des naissances pour réaliser les catégories des régions de nationalité)
+* **Liens entre les résultats des différents carnets / carnet pouvant faciliter la catégorisation dans un autre carnet ( carte à points des naissances pour réaliser les catégories des régions de nationalité)**
 
-* Intérêt heuristique: voir des éléments invisibles à l'oeil nu,  quantitatif peut être au service du qualitatif.
+* **Déstablisation due au changement d'échelle: réflexe de vouloir revenir à l'individu, permet d'adopter un regard différent sur la discipline historique.**
+
+* **Intérêt heuristique: voir des éléments invisibles à l'oeil nu,  le quantitatif et le qualitatif ne s'excluent pas, le quantitatif peut être au service du qualitatif.**
 
 * Intérêt méthodologique: présenter des résultats sous la forme de modèles statistiques.
 
-* Déstablisation due au changement d'échelle: réflexe de vouloir revenir à l'individu, permet d'adopter un regard différent sur la discipline historique. 
+
  
 
 
