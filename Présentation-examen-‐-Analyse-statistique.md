@@ -19,7 +19,7 @@ Il y'a donc eu moins de créateurs/trices de mode né.e.s entre 1985 et 2000. Pe
 ![image](https://github.com/czeacach/fashion_designers/assets/147306689/27bf3069-bc01-4a87-b6a2-b99aabc65772)
 **Commentaire du diagramme en barres représentant la distribution des années de naissance de l'effectif par période de 10 ans avec indication de la proportion des hommes et des femmes pour chaque période.**
 
-En ce qui concerne la distribution de la fréquence des genres, on constate que les femmes ont toujours représenté plus de la moitié ou la moitié des effectifs. Au 19e siècle, elles étaient majoritairement représentées, plus de 60%, puis au cours du 20e siècle, la fréquence relative varie entre 46% et 62%. Comme en Occident (dumoins) le domaine de la création/fabrication était un des seuls domaines où les femmes avaient la possibilité d'être professionnellement actives, ces résultats sont peu surprenants. 
+En ce qui concerne la distribution de la fréquence des genres, on constate que les femmes ont toujours représenté plus de la moitié ou la moitié des effectifs. Au 19e siècle, elles étaient majoritairement représentées, plus de 60%, puis au cours du 20e siècle, la fréquence relative varie entre 46% et 62%. Comme en Occident (du moins) le domaine de la création/fabrication était un des seuls domaines où les femmes avaient la possibilité d'être professionnellement actives, ces résultats sont peu surprenants. 
 
 ## Distribution des nationalités (=country of citizenship) et des régions du monde des nationalités
 
